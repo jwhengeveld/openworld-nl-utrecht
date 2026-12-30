@@ -1,0 +1,150 @@
+{
+  "erfVerhard": true,
+  "dakNaarFoto": true,
+  "hoogteVrij": true,
+  "bomenlijst": "utrecht.json",
+  "baksteenmuur": [
+    -700,
+    -1080,
+    600,
+    760
+  ],
+  "metselkade": [
+    -700,
+    -1080,
+    600,
+    760
+  ],
+  "eigenpand": [
+    [
+      -5.5,
+      4
+    ]
+  ],
+  "windmolen": [
+    [
+      -398.5,
+      971.5
+    ]
+  ],
+  "soort": [
+    [
+      74,
+      23,
+      "kerk"
+    ],
+    [
+      -146,
+      -8,
+      "kerk"
+    ],
+    [
+      -411,
+      493,
+      "kerk"
+    ],
+    [
+      39,
+      308,
+      "kerk"
+    ],
+    [
+      217,
+      79,
+      "kerk"
+    ],
+    [
+      272,
+      -826,
+      "kerk"
+    ],
+    [
+      -47,
+      -667,
+      "kerk"
+    ],
+    [
+      195,
+      -332,
+      "kerk"
+    ],
+    [
+      36,
+      -868,
+      "kerk"
+    ],
+    [
+      -381,
+      385,
+      "kerk"
+    ],
+    [
+      -316,
+      -207,
+      "kerk"
+    ]
+  ],
+  "hoogExtra": [
+    [
+      -167,
+      -11,
+      14
+    ],
+    [
+      -439,
+      490,
+      13
+    ],
+    [
+      240,
+      -840,
+      12
+    ],
+    [
+      -67,
+      -669,
+      11
+    ],
+    [
+      158,
+      -346,
+      11
+    ],
+    [
+      18,
+      -869,
+      11
+    ],
+    [
+      -355,
+      388,
+      10
+    ],
+    [
+      -188.5,
+      564,
+      9
+    ],
+    [
+      -5.5,
+      4,
+      20
+    ],
+    [
+      -398.5,
+      971.5,
+      18
+    ]
+  ],
+  "winkellijst": "utrecht.txt",
+  "lijstStraal": 70,
+  "winkelWeg": "tandarts|huisarts|fysio|advoca|notaris|makelaar|uitzend|eroshop|erosh|smart ?shop|coffeeshop|head ?shop|tattoo|piercing|massage|\\bspa\\b|rookwinkel|tabak|wietstok|microdose|mushroom|^lust109$",
+  "eigendeel": [
+    [
+      -5.5,
+      4,
+      18,
+      24
+    ]
+  ]
+}
