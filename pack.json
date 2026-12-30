@@ -9,12 +9,12 @@
   "beschrijvingen": {
     "en": "The old city of Utrecht at full scale, with the Dom Tower, the Oudegracht and its wharves, the station, trams, trains and buses."
   },
-  "versie": "1.0.0",
+  "versie": "1.0.1",
   "engineMin": "2.4.1",
   "engineMax": "2.6.3",
   "maker": {
-    "naam": "Jan Willem Hengeveld",
-    "github": "jwhengeveld"
+    "naam": "bertt",
+    "github": "bertt"
   },
   "repository": "https://github.com/jwhengeveld/openworld-nl-utrecht",
   "licentie": {
@@ -23,6 +23,7 @@
     "beelden": "zie LICENSE"
   },
   "bronvermelding": [
+    "Naar slop-utrecht van bertt (github.com/bertt/slop-utrecht, MIT, © 2026 Mr.doob)",
     "BGT, BAG, AHN en luchtfoto: Kadaster, PDOK en Het Waterschapshuis",
     "Kaartgegevens: © OpenStreetMap-bijdragers (ODbL)",
     "Winkels, sporen en plekken: © OpenStreetMap-bijdragers (ODbL); dienstregeling: OVapi en Stichting OpenGeo",
@@ -216,7 +217,7 @@
     { "pad": "scripts/wijken.json", "grootte": 3848, "hash": "e6ebf4e2eeca012a3f58c97ba1c569466f261b44d860ebf5cc7889901fcf3cad" },
     { "pad": "scripts/winkels.txt", "grootte": 57219, "hash": "059a1f80e00999e48a7557080832e0fb9b2d343a0172e1773cf99932385840e2" },
     { "pad": "stad.js", "grootte": 330, "hash": "3ef244f35984a48a93be3bab78f8f2c19d4b9cf5ec93e33e04e3f6644bc171de" },
-    { "pad": "stad.json", "grootte": 24896, "hash": "65021be20d032b95d8f8a10b1b1ff25f7258b7c4cdc990f6ffdbb1e9aec87af4" },
+    { "pad": "stad.json", "grootte": 24896, "hash": "a3f7dad52f1bd349fd95b4fca47d439f55ac36c304367172d77c2562983787b7" },
     { "pad": "stadtekst.js", "grootte": 2160, "hash": "c5e6bb3816d7ad4b7b688e319d74b9f2e7aa6bb020f40c89c36274c33e62ba95" },
     { "pad": "taal/en.js", "grootte": 14039, "hash": "70b5035aa38b633cbbac4660904e4db9bf1166733907b3d0debf6e8291a1f094" },
     { "pad": "taal/index.js", "grootte": 265, "hash": "187d83c045c2eadf195ca4598edc9feebd7a491355f1061d6f63d4ccc981a2dc" },

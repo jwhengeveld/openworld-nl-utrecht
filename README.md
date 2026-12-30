@@ -1,11 +1,10 @@
-<!-- gemaakt met uitgeven; haal deze regel weg als je het zelf wilt bijhouden -->
 # Utrecht
 
 De binnenstad van Utrecht op ware grootte, met de Domtoren, de Oudegracht en haar werven, het station, trams, treinen en bussen.
 
 [![Speel deze stad](knop.svg)](https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-nl-utrecht)
 
-Versie 1.0.0, 69 MB. Gemaakt door Jan Willem Hengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Versie 1.0.1, 69 MB. Oorspronkelijke maker: [bertt](https://github.com/bertt), met [slop-utrecht](https://github.com/bertt/slop-utrecht). Dit is de stad voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ## Spelen
 
@@ -36,6 +35,7 @@ Meer hierover: [het formaat van een pakket](https://github.com/jwhengeveld/openw
 
 ## Bronnen en licentie
 
+- Naar slop-utrecht van bertt (MIT, © 2026 Mr.doob)
 - BGT, BAG, AHN en luchtfoto: Kadaster, PDOK en Het Waterschapshuis
 - Kaartgegevens: © OpenStreetMap-bijdragers (ODbL)
 - Winkels, sporen en plekken: © OpenStreetMap-bijdragers (ODbL); dienstregeling: OVapi en Stichting OpenGeo
@@ -54,7 +54,7 @@ Zie ook `LICENSE`. Kaartgegevens houden de licentie van hun bron.
 
 The old city of Utrecht at full scale, with the Dom Tower, the Oudegracht and its wharves, the station, trams, trains and buses.
 
-Version 1.0.0, 69 MB. Made by Jan Willem Hengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Version 1.0.1, 69 MB. Original maker: [bertt](https://github.com/bertt), with [slop-utrecht](https://github.com/bertt/slop-utrecht). This is the city for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ### Playing
 
