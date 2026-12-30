@@ -1,0 +1,1416 @@
+# winkels en horeca, uit OpenStreetMap (ODbL), nog na te lopen: merk (of - ) | naam | soort | straat nummer | breedte van de pui
+-|Utrecht Pinoy Store|super|1e daalsedijk 222|7
+-|Weggeefwinkel Utrecht|kringloop|2e daalsedijk 2|8
+-|Kapsalon Gezellig|kapper|abstederdijk 14|5.5
+-|Olivier|kroeg|achter clarenburg 6|7
+zeeman|||achter clarenburg 12|7
+-|Sirado|juwelier|achter clarenburg 17|5.5
+-|Em Nail Studio|schoonheid|achter clarenburg 19|6
+-|Kilo Kilo|kleding|achter clarenburg 20|7
+-|Zolamanola|kleding|achter clarenburg 23|7
+wibra|||achter clarenburg 32|7
+-|Taamaraa|eten|achter clarenburg 39|7
+newyorker|||achter clarenburg 48|7
+-|City U Nails|schoonheid|achter clarenburg 57|6
+-|La Dress|snack|achter clarenburg 59|6
+-|DomCafé|koffie|achter de dom 3|6.5
+-|Kluts|koffie|achter de dom 6|6.5
+-|Utregs Wijnhuis|slijter|achter de dom 8|6
+-|Il Mulino|ijs|adelaarstraat 2|5.5
+-|O'Leary's|kroeg|adelaarstraat 23|7
+-|La Calle|snack|adelaarstraat 25|6
+-|Slagerij De Molen|slager|adelaarstraat 30|6
+-|De Molen Barbershop|kapper|adelaarstraat 40|5.5
+-|Odin|super|adelaarstraat 48|7
+-|Pezzo d'Italia|snack|adelaarstraat 69|6
+-|Anasser|super|adelaarstraat 80|6.5
+-|Roti Kitchen|snack|adelaarstraat 112|6
+-|Kashmir Kitchen|snack|adelaarstraat 120|6
+-|Masters in Hair|kapper|adriaen van ostadelaan 6|5.5
+-|Henri Bloem|slijter|adriaen van ostadelaan 12|6
+-|Casa Italia|ijs|adriaen van ostadelaan 14|5.5
+trekpleister|||adriaen van ostadelaan 18|8
+-|Hanke|cadeau|adriaen van ostadelaan 21|6.5
+-|Restaurant 1818|eten|adriaen van ostadelaan 22|7
+-|Hairstyling Blitzz|kapper|adriaen van ostadelaan 23|5.5
+-|House of Special Sports|sport|adriaen van ostadelaan 39|8
+plus|||adriaen van ostadelaan 40|12
+-|Zen Zon Zee|schoonheid|adriaen van ostadelaan 43|6
+-|Beauty Fabrique|schoonheid|adriaen van ostadelaan 45|6
+-|Rijwielhandel Tieleman|fietsen|adriaen van ostadelaan 55|8
+-|De Bakkert|bakker|adriaen van ostadelaan 57|6
+-|Bloemenboutique Nicole|bloemen|adriaen van ostadelaan 59|6
+-|De Keuken van Max Catering|eten|adriaen van ostadelaan 61|7
+-|HIP Oost|cadeau|adriaen van ostadelaan 63|6
+-|Van Ostade|eten|adriaen van ostadelaan 65|7
+-|Restaurant Kaatje's|eten|adriaen van ostadelaan 67|7
+-|nijntje museumwinkel|cadeau|agnietenstraat 1|6
+-|nijntje museumcafé|koffie|agnietenstraat 2|6.5
+-|Cees|kapper|alexander numankade 57|5.5
+-|Rose & Vanilla|bakker|amsterdamsestraatweg 13|6
+-|Ekoplaza|super|amsterdamsestraatweg 15|12
+-|Sahan|super|amsterdamsestraatweg 27|7
+-|Ali Modehuis|kleding|amsterdamsestraatweg 32|7
+-|Blush & Bound|boeken|amsterdamsestraatweg 44|7
+-|Nyan Switi|eten|amsterdamsestraatweg 48|7
+-|Massawa|eten|amsterdamsestraatweg 54|7
+ah|||amsterdamsestraatweg 56|12
+-|Wawollie|kringloop|amsterdamsestraatweg 67|9
+kruidvat|||amsterdamsestraatweg 69|8
+-|AWB Computing|elektro|amsterdamsestraatweg 75|6
+-|Green Hairstyling|kapper|amsterdamsestraatweg 81|5.5
+-|Rigakis|slijter|amsterdamsestraatweg 88|6
+-|Habesha Shop|super|amsterdamsestraatweg 91|7
+-|Ariana|telefoon|amsterdamsestraatweg 96|5
+-|Buurtbier|slijter|amsterdamsestraatweg 116|6
+-|Comi Nails & Spa|schoonheid|amsterdamsestraatweg 121|6
+-|The Brow Boss|schoonheid|amsterdamsestraatweg 129|6
+-|Creta|snack|amsterdamsestraatweg 138|6
+-|Bab Al Yemen|eten|amsterdamsestraatweg 144|7
+-|Optie1|telefoon|amsterdamsestraatweg 144|5
+-|Coco Clinics|schoonheid|amsterdamsestraatweg 150|6
+-|Leyskin|schoonheid|amsterdamsestraatweg 158|6
+-|Bike Store Utrecht|fietsen|amsterdamsestraatweg 173|8
+-|Grillroom Café Saray|snack|amsterdamsestraatweg 176|6
+-|Brothers Barbershop|kapper|amsterdamsestraatweg 177|5.5
+-|S. One Love Africanshop|super|amsterdamsestraatweg 179|7
+-|Crazy Bun Burgers|snack|amsterdamsestraatweg 182|6
+-|Kabul Market|super|amsterdamsestraatweg 186|12
+-|Ballsy Bites|snack|amsterdamsestraatweg 188|6
+-|Hing Kee|eten|amsterdamsestraatweg 191|7
+-|Barbershop The Point|kapper|amsterdamsestraatweg 194|5.5
+-|Salon Maher|kapper|amsterdamsestraatweg 196|5.5
+-|Beautiful Nail|schoonheid|amsterdamsestraatweg 202|6
+-|Baba|eten|amsterdamsestraatweg 206|7
+-|SisterStore|kleding|amsterdamsestraatweg 212|7
+-|ModestScarfs|kleding|amsterdamsestraatweg 216|7
+-|Kinki Kappers|kapper|amsterdamsestraatweg 218|5.5
+-|The Realest Barbers|kapper|amsterdamsestraatweg 224|5.5
+-|Samira's Secret|schoonheid|amsterdamsestraatweg 229|6
+-|Bakkerij Ak-Hizmet|bakker|amsterdamsestraatweg 230|6
+-|New Asya|snack|amsterdamsestraatweg 234|6
+-|Bestaria Straatweg|snack|amsterdamsestraatweg 242|6
+-|Hair Salon George|kapper|amsterdamsestraatweg 250|5.5
+-|Punjabi Taste|eten|amsterdamsestraatweg 252|7
+-|Cibari|eten|amsterdamsestraatweg 257|7
+-|No1 Laser Clinic|schoonheid|amsterdamsestraatweg 259|6
+-|FreeWheeler|fietsen|amsterdamsestraatweg 261|8
+-|Nejma ster|snack|amsterdamsestraatweg 265|6
+-|De Kleine Fietshoek|fietsen|amsterdamsestraatweg 266|8
+-|Grill Bar Pasa Lokanta|snack|amsterdamsestraatweg 267|6
+-|Deugniet Kleding|kleding|amsterdamsestraatweg 268|7
+-|Juuls Hummus|eten|baanstraat 1|7
+-|Manneken Pis|snack|bakkerstraat 1|6
+livera|||bakkerstraat 4|7
+-|Darras|koffie|bakkerstraat 5|6.5
+-|Lucardi|juwelier|bakkerstraat 6|5.5
+-|Sando|snack|bakkerstraat 7|6
+-|Skatestore|kleding|bakkerstraat 9|7
+-|Nuts Vintage|kleding|bakkerstraat 10|7
+-|Jos van Dijck|kleding|bakkerstraat 12|7
+-|Franky Brown Vintage|kleding|bakkerstraat 16|7
+specsavers|||bakkerstraat 17|6
+bakkerbart|||bakkerstraat 18|6
+-|The Matcha Society|koffie|bakkerstraat 21|6.5
+-|Little Wonderland|schoonheid|bakkerstraat 23|6
+-|Grit|optiek|bakkerstraat 25|6
+-|Nomono|kroeg|bemuurde weerd o.z. 13|6.5
+-|LiffNa|koffie|bemuurde weerd o.z. 36|6.5
+-|Saowapa|eten|bemuurde weerd o.z. 44|7
+-|Herenkapsalon Nieuw|kapper|bilderdijkstraat 53|5.5
+-|Pjay|kroeg|biltstraat 1|6.5
+-|Sonmat|eten|biltstraat 5|7
+-|De Beuntjes|eten|biltstraat 6|7
+-|Chidóz|eten|biltstraat 7|7
+-|Larrin|kapper|biltstraat 9|5.5
+-|Broodje Ben|snack|biltstraat 14|6
+-|Concours|eten|biltstraat 20|7
+-|Concours|kroeg|biltstraat 23|6.5
+-|Bastacosi|eten|biltstraat 33|7
+praxis|||biltstraat 35|14
+-|Biltstraat Wine and Whisky|slijter|biltstraat 36|6
+-|De keuken van Thijs|eten|biltstraat 41|7
+dominos|||biltstraat 43|6
+bruna|||biltstraat 46|7
+-|The Winetable|eten|biltstraat 47|7
+-|Heimat|eten|biltstraat 48|7
+-|Grillroom Sphinx|snack|biltstraat 51|6
+-|Lux Delicatessen|kaas|biltstraat 52|5.5
+-|Indonesia Asli|eten|biltstraat 56|7
+bagels|||biltstraat 60|6.5
+-|Odin|super|biltstraat 62|7
+-|Binnen Best|kroeg|biltstraat 63|7
+-|Biologische Slagerij|slager|biltstraat 66|6
+-|Café Tante Door|kroeg|biltstraat 69|6.5
+jumbo|||biltstraat 74|12
+-|Van den Bergh Optiek|optiek|biltstraat 80|6
+-|De Pieper|snack|biltstraat 83|6
+-|Bedo Bikes|fietsen|biltstraat 87|8
+ah|||biltstraat 90|12
+-|Terra Moto|koffie|biltstraat 98|6.5
+-|Fietsvoordeelshop.nl|fietsen|biltstraat 453|8
+-|En Public|eten|blauwkapelseweg 30|7
+-|Proost!|eten|bollenhofsestraat 2|7
+-|C'est Ça|eten|bollenhofsestraat 142|7
+-|Bosboom|snack|bosboomstraat 22|6
+-|Trattoria da Roberto|eten|bosboomstraat 24|7
+-|Le Mignon|eten|boterstraat 15|7
+-|Nike|kleding|boven vredenburgpassage 4|7
+-|Ecco|schoenen|boven vredenburgpassage 6|7
+-|Timberland|kleding|boven vredenburgpassage 9|7
+-|WE|kleding|boven vredenburgpassage 10|7
+open32|||boven vredenburgpassage 15|7
+-|Sissy-Boy|kleding|boven vredenburgpassage 17|7
+-|Siebel|juwelier|boven vredenburgpassage 21|5.5
+-|Dutch Homemade|ijs|boven vredenburgpassage 100|5.5
+jeanscentre|||boven vredenburgpassage 101|7
+-|YOYO!|koffie|boven vredenburgpassage 102|6.5
+-|Bijou Brigitte|juwelier|boven vredenburgpassage 104|5.5
+cena|||boven vredenburgpassage 107|7
+hm|||boven vredenburgpassage 108|7
+only|||boven vredenburgpassage 111|7
+hunkemoller|||boven vredenburgpassage 113|7
+-|Courir|schoenen|boven vredenburgpassage 115|7
+-|VILA|kleding|boven vredenburgpassage 117|7
+-|Pieces|kleding|boven vredenburgpassage 118|7
+douglas|||boven vredenburgpassage 119|6
+-|Coco & Sebas|snoep|boven vredenburgpassage 120|5.5
+-|Ace & Tate|optiek|boven vredenburgpassage 122|6
+-|De Pizzabakkers|eten|brederoplein 6|7
+-|Café Marktzicht|kroeg|breedstraat 4|6.5
+-|Sansa Wonen|cadeau|breedstraat 5|6.5
+-|De Stadsgenoot|kroeg|breedstraat 8|6.5
+-|Blij|eten|brugstraat 2|7
+-|De Kwekerij|eten|burgemeester annie brouwerlaan 2|7
+-|NOON bar|koffie|burgemeester fockema andreaeplein 1|6.5
+-|Kesler|bouw|burgemeester reigerstraat 2|7
+-|Bike2go|fietsen|burgemeester reigerstraat 6|8
+-|Zinin|cadeau|burgemeester reigerstraat 11|6
+-|Nieuwe Oost|bed|burgemeester reigerstraat 12|8
+-|SAB|koffie|burgemeester reigerstraat 13|6.5
+-|Anne&Max|koffie|burgemeester reigerstraat 15|6.5
+-|Klaarenbeek Interieurs|bed|burgemeester reigerstraat 16|8
+-|The Little Nail Room|schoonheid|burgemeester reigerstraat 19|6
+-|Hooft by Breunesse|kaas|burgemeester reigerstraat 20|5.5
+-|Delete|schoonheid|burgemeester reigerstraat 21|6
+-|LOOS|super|burgemeester reigerstraat 24|7
+-|Van der Heijde|optiek|burgemeester reigerstraat 26|6
+-|The Thai|eten|burgemeester reigerstraat 27|7
+-|Vegan Sushi Bar|eten|burgemeester reigerstraat 29|7
+-|Hizi Hair|kapper|burgemeester reigerstraat 30|5.5
+-|Asian Noodles Kitchen|eten|burgemeester reigerstraat 31|7
+-|Tutti a Tavola|kaas|burgemeester reigerstraat 32|5.5
+-|Bakker van Eekeren|bakker|burgemeester reigerstraat 33|6
+-|All Beauty Treatments|schoonheid|burgemeester reigerstraat 34|6
+gallgall|||burgemeester reigerstraat 35|6
+-|Slagerij Brouwer|slager|burgemeester reigerstraat 38|6
+etos|||burgemeester reigerstraat 42|8
+-|Verspeek|bakker|burgemeester reigerstraat 43|6
+-|Cerveceria Boulevard|eten|burgemeester reigerstraat 45|7
+-|Snackbar De Reiger|snack|burgemeester reigerstraat 56|6
+ah|||burgemeester reigerstraat 57|12
+-|Thuisin|cadeau|burgemeester reigerstraat 60|6.5
+-|Buurten In Oost|eten|burgemeester reigerstraat 61|7
+-|Cupp|koffie|burgemeester reigerstraat 63|6.5
+-|Van der Werff|cadeau|burgemeester reigerstraat 64|6.5
+-|Hairfix|kapper|burgemeester reigerstraat 66|5.5
+-|Grapedistrict|slijter|burgemeester reigerstraat 70|6
+-|Echt Ierland|reis|burgemeester reigerstraat 74|6
+-|Rower Bikeshop|fietsen|burgemeester ter pelkwijklaan 92|8
+-|KweekVijver Utrecht|kroeg|burgemeester ter pelkwijklaan 174|6.5
+-|Unicef|kringloop|buurkerkhof 4|8
+-|Asia Street Cooking|eten|catharijne esplanade 2|7
+-|Bread & Co|koffie|catharijne esplanade 4|6.5
+-|Salsa Shop|snack|catharijne esplanade 6|6
+-|Icon|eten|catharijne esplanade 7|7
+-|MADO|koffie|catharijne esplanade 7|6.5
+-|Vascobelo|koffie|catharijne esplanade 8|6.5
+bagels|||catharijne esplanade 10|6.5
+starbucks|||catharijne esplanade 11|6.5
+-|Sla|eten|catharijne esplanade 45|7
+-|Comptoir Libanais|eten|catharijne esplanade 49|7
+-|Lindt|snoep|catharijnepassage 1|5.5
+-|Lego|speelgoed|catharijnepassage 7|7
+-|YOYO!|koffie|catharijnepassage 7|6.5
+-|Laag Catharijne|fietsen|catharijnesingel 28|8
+-|De Apotheek|eten|catharijnesingel 57|7
+-|Saar Café & Deli|koffie|catharijnesingel 81|6.5
+-|My Jewellery|juwelier|choorstraat 7|5.5
+-|Caroline Biss|kleding|choorstraat 11|7
+-|Manfield|schoenen|choorstraat 12|7
+-|ALIX|kleding|choorstraat 13|7
+-|Club collectables|kleding|choorstraat 14|7
+-|Cocon|kleding|choorstraat 17|7
+-|Calzature|schoenen|choorstraat 19|7
+jonesjones|||choorstraat 20|7
+-|Covers|kleding|choorstraat 25|7
+-|Fashion Tiger|kleding|choorstraat 26|7
+-|Mutsaers|kleding|choorstraat 28|7
+-|Jacques|koffie|choorstraat 33|6.5
+-|Punte|juwelier|choorstraat 34|5.5
+-|STACH|koffie|choorstraat 42|6.5
+-|G-Star Raw|kleding|clarenburg 7|7
+-|Oakberry Açaí bowls|snack|clarenburg 7|6
+-|Snipes|schoenen|clarenburgplateau 5|7
+-|Jack & Jones|kleding|clarenburgplateau 11|7
+-|Stradivarius|kleding|clarenburgplateau 14|7
+-|Pearle|optiek|clarenburgplein 1|6
+-|Søstrene Grene|cadeau|clarenburgplein 3|6.5
+mango|||clarenburgplein 4|7
+-|Sissy-Boy|kleding|clarenburgplein 9|7
+-|Zara Home|cadeau|clarenburgplein 10|6.5
+-|De Ping Pong Club|kroeg|concordiastraat 80|6.5
+-|De Troef spelletjescafé|koffie|concordiastraat 80|6.5
+-|Pleyn|eten|croeselaan 4|7
+-|The Green House|eten|croeselaan 16|7
+-|Uncle Jim|eten|croeselaan 91|7
+-|Go Fast|fietsen|croeselaan 94|8
+-|The Table|koffie|croeselaan 182|6.5
+-|Dr Velo|fietsen|croeselaan 183|8
+-|Paul Pessel Sport|sport|croeselaan 183|8
+-|Toko Tjiau Jiang|super|croeselaan 199|7
+-|Budget Fietsen|fietsen|croeselaan 205|8
+-|Kaffeetaria|koffie|croeselaan 207|6.5
+plus|||croeselaan 297|12
+-|Gran Cafe Brava|eten|croeselaan 303|7
+-|Kapsalon van der Vlist|kapper|croeselaan 343|5.5
+-|Bakkerij Afrah|bakker|damstraat 6|6
+kruidvat|||damstraat 7|8
+-|Benny's|bakker|damstraat 8|6
+woktogo|||damstraat 13|6
+-|Dar al Maghreb|eten|damstraat 17|7
+-|Oued Amlil|snack|damstraat 21|6
+-|Deluxe|eten|damstraat 22|7
+-|Bidoe|eten|damstraat 25|7
+-|Sushi & Vega|snack|damstraat 28|6
+-|Soma Nour|snack|damstraat 32|6
+-|Casa|eten|damstraat 44|7
+-|Hanzade Çiğköfte|snack|damstraat 45|6
+-|Bendi FoodCenter|super|damstraat 58|12
+-|Utrecht Bike|fietsen|damstraat 76|8
+-|The Happy Toko|schoonheid|dijkstraat 2|6
+-|Koi|eten|domplein 2|7
+-|LOOF|eten|domplein 8|7
+-|Walden|kroeg|domplein 16|7
+-|Lebowski|koffie|domplein 17|6.5
+-|Badabing|koffie|domplein 20|6.5
+-|Bij Den Dom|cadeau|domstraat 3|6.5
+-|Anne&Max|koffie|domstraat 4|6.5
+-|Noshirt Studio|kleding|domstraat 25|7
+-|Sanju Ramen|snack|donkeregaard 2|6
+-|Tijm|koffie|donkeregaard 3|6.5
+-|Anne&Max|koffie|donkeregaard 4|6.5
+-|Orloff|kroeg|donkeregaard 8|7
+-|Talud9|kroeg|donkeregaard 9|6.5
+-|De Vingerhoed|koffie|donkeregaard 11|6.5
+-|Heen en Weer|koffie|donkeregaard 13|6.5
+-|Vintage Clothing|kleding|donkerstraat 4|7
+-|Wasabite|eten|draaiweg 22|7
+kruidvat|||draaiweg 61|8
+-|Una Más|slijter|draaiweg 65|6
+-|Mykonos|eten|drakenburgstraat 3|7
+-|Mezzeria Milo|eten|drieharingstraat 2|7
+-|Firma Pickles|snack|drieharingstraat 3|6
+-|Vis & Meer|eten|drieharingstraat 4|7
+-|Mr. Finch|eten|drieharingstraat 5|7
+-|Margie's|eten|drieharingstraat 9|7
+-|Bar Basta|eten|drieharingstraat 10|7
+-|FAK Kitchen|eten|drieharingstraat 16|7
+-|Vintage|eten|drieharingstraat 18|7
+-|De Markt|eten|drieharingstraat 27|7
+-|Naast de Markt|eten|drieharingstraat 31|7
+-|Espressobar Lodewijk|koffie|drift 27|6.5
+-|Museumcafé Ginkgo|koffie|eligenstraat 37|6.5
+-|Insolence|eten|f.c. dondersstraat 2|7
+-|Freem bikes & coffee|fietsen|gansstraat 60|8
+-|Boon's Dagmarkt|super|ganzenmarkt 6|12
+-|De Utrechtse|boeken|ganzenmarkt 10|7
+-|Bar Cava|eten|ganzenmarkt 12|7
+-|Poolcafé Hart van Utrecht|kroeg|ganzenmarkt 16|6.5
+-|Twintig|eten|ganzenmarkt 20|7
+-|Ubica|eten|ganzenmarkt 24|7
+-|El Greco|snack|ganzenmarkt 28|6
+-|Keen Coffee bar|koffie|ganzenmarkt 30|6.5
+-|Restaurant Karel 5|eten|geertebolwerk 1|7
+-|Dunkin'|snack|gildenkwartier 165|6
+normal|||gildenkwartier 167|8
+-|Bob Bayer|schoenen|gildenkwartier 173|7
+-|Amazing Oriental|super|gildenkwartier 175|12
+intertoys|||gildenkwartier 179|7
+mediamarkt|||gildenkwartier 181|9
+mcdonalds|||gildenkwartier 195|6
+-|Europa|eten|gildstraat 73|7
+livera|||godebaldkwartier 47|7
+hollandbarrett|||godebaldkwartier 49|6
+-|Calzedonia|kleding|godebaldkwartier 54|7
+-|Intimissimi|kleding|godebaldkwartier 54|7
+-|Kilo Kilo|kleding|godebaldkwartier 54|7
+bruna|||godebaldkwartier 70|7
+-|Surya To Go|snack|godebaldkwartier 80|6
+-|Popsyz|snack|godebaldkwartier 84|6
+etos|||godebaldkwartier 87|8
+gallgall|||godebaldkwartier 94|6
+ah|||godebaldkwartier 149|12
+-|Hagenouw|eten|godebaldkwartier 255|7
+-|Tai Soen|eten|godebaldkwartier 275|7
+hema|||godebaldkwartier 325|12
+kruidvat|||godebaldkwartier 333|8
+action|||godebaldkwartier 445|11
+-|Baan Nok Thais Streetfood|eten|groenendaalstraat 2|7
+-|Snackbar Grutto|snack|gruttostraat 1|6
+-|Bij Bram|eten|h.j. schimmelplein 1|7
+-|The Fools Cocktail Bar|kroeg|hamburgerstraat 14|6.5
+-|De Goedheyd|eten|hamburgerstraat 17|7
+-|Tuttigusti|snack|hamburgerstraat 18|6
+-|Ruig|eten|handelskamerstraat 2|7
+-|Miyagi and Jones|eten|handelskamerstraat 14|7
+-|Sincero|kleding|hardebollenstraat 1|7
+-|Onigiri Shokudo|eten|hardebollenstraat 2|7
+-|Ombretta|eten|hardebollenstraat 4|7
+-|Ster|naai|hardebollenstraat 6|5.5
+-|Little Beershop|slijter|hardebollenstraat 7|6
+-|De Vinotheek|slijter|hardebollenstraat 8|6
+-|Life's a Peach|koffie|hardebollenstraat 9|6.5
+-|Pizza Beppe|eten|hardebollenstraat 10|7
+-|Mirk|kleding|hardebollenstraat 11|7
+-|Kettingkunst|juwelier|haverstraat 3|5.5
+-|Akazimi|naai|hof van st.-jan 1|5.5
+-|Pommes Frites|snack|hollandse toren 4|6
+-|The Burger Federation|snack|hollandse toren 4|6
+sting|||hollandse toren 9|7
+-|Pieces|kleding|hollandse toren 48|7
+-|Zara|kleding|hollandse toren 56|7
+-|Zara|kleding|hollandse toren 89|7
+starbucks|||hollandse toren 97|6.5
+-|José & Kappers|kapper|homeruslaan 72|5.5
+jamin|||hoog catharijnepassage 2|5.5
+-|Guess|kleding|hoog catharijnepassage 3|7
+-|Samsung|elektro|hoog catharijnepassage 5|9
+hm|||hoog catharijnepassage 9|6.5
+-|Skechers|schoenen|hoog catharijnepassage 11|7
+cottonclub|||hoog catharijnepassage 13|7
+only|||hoog catharijnepassage 15|7
+nelson|||hoog catharijnepassage 16|7
+miniso|||hoog catharijnepassage 17|11
+-|Foot Locker|schoenen|hoog catharijnepassage 19|7
+-|Leonidas|snoep|hoog catharijnepassage 21|5.5
+-|Sunglass Hut|optiek|hoog catharijnepassage 21|6
+-|Levi's|kleding|hoog catharijnepassage 22|7
+-|Lyle & Scott|kleding|hoog catharijnepassage 24|7
+vanharen|||hoog catharijnepassage 25|7
+-|Flying Tiger Copenhagen|discount|hoog catharijnepassage 26|11
+-|Monki|kleding|hoog catharijnepassage 28|7
+-|Weekday|kleding|hoog catharijnepassage 28|7
+-|Lucardi|juwelier|hoog catharijnepassage 32|5.5
+-|Swarovski|juwelier|hoog catharijnepassage 32|5.5
+-|JD Sports|sport|hoog catharijnepassage 34|8
+-|Fufu Coffee Studio|koffie|hooghiemstraplein 51|6.5
+-|Karibu|eten|hooghiemstraplein 55|7
+-|Kapsalon The Future|kapper|hopakker 176|5.5
+-|CLK bike|fietsen|ina boudier-bakkerhof 2|8
+-|SweetGreen|kaas|ina boudier-bakkerhof 2|5.5
+dominos|||ina boudier-bakkerhof 2|6
+-|Beban|kapper|ina boudier-bakkerhof 4|5.5
+-|De Kaasbaron|kaas|ina boudier-bakkerhof 4|5.5
+primera|||ina boudier-bakkerhof 4|6
+jumbo|||ina boudier-bakkerhof 64|12
+-|Neplenbroek|bakker|ina boudier-bakkerhof 66|6
+-|Una Más|slijter|ina boudier-bakkerhof 68|6
+kruidvat|||ina boudier-bakkerhof 70|8
+-|HAS|snack|ina boudier-bakkerhof 76|6
+-|Anne&Max|koffie|jaarbeursboulevard 254|6.5
+-|Miracolo|koffie|jaarbeursboulevard 256|6.5
+-|Vegan Pizza Bar|eten|jaarbeursboulevard 264|7
+-|Yakitori Kawa|eten|jaarbeursboulevard 266|7
+-|Speys eten en drinken|eten|jaarbeursboulevard 2002|7
+-|Brasserie Metro|eten|jaarbeursplein 15|7
+-|Fiets & Service|fietsen|jaarbeursplein 15|8
+-|SPAR city|super|jaarbeursplein 15|7
+-|Grieks café Athene|kroeg|jacobijnenstraat 6|6.5
+-|Itchy|kapper|jacobskerkhof 1|5.5
+-|It's a present|cadeau|jacobskerkhof 50|6
+-|Libelle Salon|kapper|jan van scorelstraat 60|5.5
+-|Olijfje|super|jan van scorelstraat 81|12
+-|InaCorner|eten|jan van scorelstraat 161|7
+-|Mick O'Connells|kroeg|jansdam 3|7
+-|Studio Henk|bed|janskerkhof 5|8
+-|Café Carèl|eten|janskerkhof 6|7
+-|Bijleveld|boeken|janskerkhof 7|7
+-|The Streetfood club|koffie|janskerkhof 9|6.5
+-|Carmel Market|eten|janskerkhof 10|7
+-|Hofman Café|kroeg|janskerkhof 17|7
+-|Kembar|eten|janskerkhof 19|7
+-|'t Pakhuis|kroeg|janskerkhof 21|7
+-|De Jansbar|eten|janskerkhof 22|7
+-|Surya|eten|janskerkhof 23|7
+-|Pizza Beppe|eten|janskerkhof 24|7
+-|Broodje Carlo|snack|janskerkhof 25|6
+-|Theatercafé De Bastaard|kroeg|jansveld 17|7
+-|Nick Justin|kapper|jansveld 49|5.5
+-|Guilty Pretzel|bakker|jeremias de deckerstraat 2|6
+-|Ddadi|eten|jongeneelwerf 28|7
+-|Sham|kapper|kanaalstraat 44|5.5
+-|Chicken Corner 030|snack|kanaalstraat 50|6
+-|Ben Sali|super|kanaalstraat 52|6.5
+-|Mevlana|snack|kanaalstraat 53|6
+-|Rozana|snoep|kanaalstraat 55|5.5
+-|Helal Shoarma|snack|kanaalstraat 56|6
+-|Bey Tours|reis|kanaalstraat 58|6
+-|Slagerij Lombok|slager|kanaalstraat 58|6
+-|Nehir|bakker|kanaalstraat 61|6
+-|Taza|bakker|kanaalstraat 63|6
+-|Besseling|slijter|kanaalstraat 65|6
+-|Teeuwen|dieren|kanaalstraat 67|7
+-|Le Boutique|kleding|kanaalstraat 74|7
+-|Eethuis Aarti|eten|kanaalstraat 75|7
+-|Kanaalnet|telefoon|kanaalstraat 78|5
+-|De Pers|super|kanaalstraat 82|12
+-|Petit Restaurant Royal|eten|kanaalstraat 83|7
+-|Yunak|eten|kanaalstraat 84|7
+-|Hajar Paleis|kleding|kanaalstraat 88|7
+-|Baraka Market|super|kanaalstraat 92|7
+-|Tashkita Textile|kleding|kanaalstraat 93|7
+-|La Femme|kleding|kanaalstraat 95|7
+-|Afhaalcentrum Baraka|eten|kanaalstraat 102|7
+-|Jopie's Bloemenhuis|bloemen|kanaalstraat 105|6
+-|Lombok Fish|snack|kanaalstraat 107|5.5
+-|Slagerij W. van Beek|slager|kanaalstraat 109|6
+-|Hemel & Aarde|eten|keistraat 8|7
+-|Vélosophie|fietsen|kerkstraat 19|8
+-|Nino & Rosa|koffie|kievitstraat 2|6.5
+-|Onwine|slijter|kintgenshaven 1|6
+-|Kwik Fit|fietsen|kleinesingel 17|8
+-|Kwik Fit|garage|kleinesingel 19|9
+-|House of Rose|schoonheid|kleinesingel 25|6
+-|Shokudo|eten|kleinesingel 41|7
+-|De Kleine Bloemensingel|bloemen|kleinesingel 43|6
+-|Cafetaria Sjors|snack|koekoekstraat 3|6
+-|Dank je de Koekoek|kringloop|koekoekstraat 20|9
+-|Café Petozzi|kroeg|koekoekstraat 25|7
+-|Beste Food Imperium|snack|koekoekstraat 55|6
+-|Adelaar Fietsen|fietsen|koekoekstraat 75|8
+-|Hall Of Frame|optiek|korte jansstraat 1|6
+-|Last Vegas|snack|korte jansstraat 3|6
+-|The Smooth Brothers|snack|korte jansstraat 4|6
+-|Sevilla|eten|korte jansstraat 5|7
+-|Bambi|snack|korte jansstraat 6|6
+-|Ebony Hairstudio|kapper|korte jansstraat 10|5.5
+-|Polleke|snack|korte jansstraat 12|6
+-|Karaf|eten|korte jansstraat 15|7
+-|Nobilia|juwelier|korte jansstraat 16|5.5
+-|Poké Perfect|eten|korte jansstraat 17|7
+-|Styled by Juuls|kleding|korte jansstraat 18|7
+-|The Addres|naai|korte jansstraat 21|5.5
+-|Ruby Rose|eten|korte jansstraat 23|7
+-|Cocopelo Haarstudio|kapper|korte koestraat 1|5.5
+-|Café Willem Slok|kroeg|korte koestraat 2|7
+-|Spaghetteria|eten|korte koestraat 4|7
+-|Kafenion|koffie|korte minrebroederstraat 5|6.5
+-|Silhouet Mode|kleding|korte minrebroederstraat 7|7
+-|Café De Zaak|kroeg|korte minrebroederstraat 9|7
+-|Ted's|eten|korte minrebroederstraat 11|7
+-|Daen's Café|koffie|korte minrebroederstraat 15|6.5
+-|Daen's Fashion|kleding|korte minrebroederstraat 17|7
+-|Daen's Greenhouse|bloemen|korte minrebroederstraat 23|6
+-|De Rechtbank|eten|korte nieuwstraat 14|7
+-|Restaurant Maeve|eten|kromme nieuwegracht 18|7
+-|Suzi|eten|kroonstraat 15|7
+-|Grit|optiek|lange elisabethstraat 1|6
+-|Siebel|juwelier|lange elisabethstraat 1|5.5
+-|FEBO|snack|lange elisabethstraat 2|6
+-|Twice As Nice|juwelier|lange elisabethstraat 3|5.5
+-|Pichii|koffie|lange elisabethstraat 4|6.5
+-|CoCo Fresh Tea & Juice|koffie|lange elisabethstraat 5|6.5
+-|Sky Juwelier|juwelier|lange elisabethstraat 7|5.5
+-|Dstrezzed|kleding|lange elisabethstraat 8|7
+-|De Rode Winkel|kleding|lange elisabethstraat 9|7
+-|Pink Gellac|schoonheid|lange elisabethstraat 12|6
+-|Broekman|kleding|lange elisabethstraat 20|7
+hollandbarrett|||lange elisabethstraat 21|6
+-|Tommy Hilfiger|kleding|lange elisabethstraat 22|7
+-|Chatime|koffie|lange elisabethstraat 25|6.5
+-|Snipes|schoenen|lange elisabethstraat 28|7
+-|Levi's|kleding|lange elisabethstraat 29|7
+-|America Today|kleding|lange elisabethstraat 33|7
+-|LACQ Nail Studio|schoonheid|lange elisabethstraat 34|6
+-|ChaYue Tea|koffie|lange elisabethstraat 35|6.5
+-|Pampling|kleding|lange elisabethstraat 36|7
+-|Sushi Time|snack|lange jansstraat 2|6
+-|Utrecht Hairstyle|kapper|lange jansstraat 6|5.5
+-|Portal|kleding|lange jansstraat 12|7
+-|Megusta|kleding|lange jansstraat 15|7
+-|'t Gras van de Buren|kroeg|lange jansstraat 16|6.5
+-|Lilo|kapper|lange jansstraat 24|5.5
+-|Wijnbar Kurk|kroeg|lange jansstraat 28|6.5
+-|Celebrity Hairextensions|kapper|lange jansstraat 63|5.5
+-|Falafel City|snack|lange jansstraat 75|6
+-|Café de Stad|kroeg|lange jufferstraat 58|7
+-|Tilt !|kroeg|lange jufferstraat 62|7
+-|Café van Wegen|kroeg|lange koestraat 19|7
+-|Kong Izakaya|eten|lange nieuwstraat 21|7
+-|De Drie Dorstige Herten|kroeg|lange nieuwstraat 47|7
+-|Café-Restaurant Terroir|eten|lange nieuwstraat 62|7
+-|Jus en Pepper|eten|lange nieuwstraat 71|7
+-|Marinus licht|cadeau|lange nieuwstraat 75|6
+-|Carioca Brazilian|eten|lange nieuwstraat 88|7
+-|La Fortuna|eten|lange smeestraat 2|7
+-|Shape Hairstyling|kapper|lange smeestraat 8|5.5
+-|Pizza'dam|eten|lange smeestraat 26|7
+-|Café DeRat|kroeg|lange smeestraat 37|7
+-|Tripleclub|kroeg|lange viestraat 1|6.5
+-|Oliver Green|eten|lange viestraat 2|7
+jamin|||lange viestraat 2|5.5
+kruidvat|||lange viestraat 2|8
+mcdonalds|||lange viestraat 3|6
+-|Silkify|schoonheid|lange viestraat 4|6
+-|De Bijenkorf|warenhuis|lange viestraat 491|12
+-|Bella Italia|eten|lauwerecht 32|7
+-|Piero's|eten|ledig erf 10|7
+-|Brothers in Law Taphouse|kroeg|ledig erf 36|7
+-|Damnlicious|snack|leidsekade 26|6
+-|Modarabia|kleding|leidsekade 27|7
+-|Utrecht Souvenirshop|cadeau|lichtegaard 1|6
+-|ANNA Pancakes|eten|lichtegaard 2|7
+-|Utrecht Souvenirs|cadeau|lichtegaard 4|6
+-|Culture Mix|juwelier|lichtegaard 7|5.5
+-|Teds All Day Brunch|eten|lichtegaard 8|7
+-|Ace & Tate|optiek|lijnmarkt 2|6
+-|Brillenliefde|optiek|lijnmarkt 7|6
+-|Oil & Vinegar|kaas|lijnmarkt 8|5.5
+-|Bond en Smolders|snoep|lijnmarkt 9|5.5
+-|Kaasbar|kroeg|lijnmarkt 12|6.5
+-|Solo per te|kleding|lijnmarkt 14|7
+-|Netjes Kleding|kleding|lijnmarkt 15|7
+-|It's A Present|cadeau|lijnmarkt 16|6
+-|All 4 Running|sport|lijnmarkt 17|8
+-|Zilch Archive Store|kleding|lijnmarkt 19|7
+-|King Louie|kleding|lijnmarkt 20|7
+-|Zuivelhoeve|kaas|lijnmarkt 20|5.5
+-|Summum|kleding|lijnmarkt 23|7
+-|Fair Priced Vintage|kleding|lijnmarkt 25|7
+-|Guillotine|eten|lijnmarkt 26|7
+-|Mae Bella|kapper|lijnmarkt 27|5.5
+-|10 Days|kleding|lijnmarkt 30|7
+-|De Duif|cadeau|lijnmarkt 31|6
+-|MUS Concept Store|cadeau|lijnmarkt 32|6.5
+-|The Urbanista|juwelier|lijnmarkt 33|5.5
+-|Wolky|schoenen|lijnmarkt 35|7
+-|Puccini Bomboni|snoep|lijnmarkt 36|5.5
+-|Eleganza|schoenen|lijnmarkt 38|7
+-|Ekademe|kleding|lijnmarkt 39|7
+-|Optical Art|optiek|lijnmarkt 40|6
+-|Oblique|kleding|lijnmarkt 41|7
+-|Meesie|cadeau|lijnmarkt 42|6
+-|Made with Love Bridal|kleding|lijnmarkt 45|7
+-|Oska|kleding|lijnmarkt 46|7
+-|Van Pommeren|elektro|lijnmarkt 47|9
+-|Bistronome des Arts|eten|lijnmarkt 48|7
+-|De Postillon|kroeg|lijnmarkt 50|7
+-|Averechts|kroeg|lijsterstraat 49|7
+-|Back and Fourth|kroeg|loeff berchmakerstraat 4|6.5
+-|Chupitos Shooter Bar|kroeg|loeff berchmakerstraat 10|6.5
+-|Atelier De Loeff|cadeau|loeff berchmakerstraat 12|6
+-|Kippig|snack|loeff berchmakerstraat 15|6
+-|JAM Japanese Head Spa|schoonheid|loeff berchmakerstraat 22|6
+-|JAM Hair & Makeup|kapper|loeff berchmakerstraat 24|5.5
+-|Bocata|snack|loeff berchmakerstraat 30|6
+-|Café Domkop|kroeg|loeff berchmakerstraat 34|7
+-|Ōsuke|koffie|loeff berchmakerstraat 36|6.5
+-|Villa Orloff|koffie|lucasbolwerk 1|6.5
+-|Sjenkels|kapper|lucasbolwerk 2|5.5
+-|B.I.T.O.N.|kroeg|lucasbolwerk 16|6.5
+-|Djakarta|eten|lucasbolwerk 19|7
+-|Bolwerk Kappers|kapper|lucasbolwerk 20|5.5
+-|Rosie|kroeg|lucasbolwerk 21|7
+-|De Potdeksel|kroeg|lucasbolwerk 22|7
+-|De Remise|koffie|maliebaanstation 16|6.5
+-|Cornelis|koffie|maliestraat 16|6.5
+-|'t Taphuys|kroeg|mariaplaats 3|6.5
+-|Domstad Slaapspecialist|bed|mariaplaats 3|8
+-|State of Art|kleding|mariaplaats 5|7
+-|Seven|eten|mariaplaats 7|7
+-|La Ciabatta|eten|mariaplaats 8|7
+-|Little Dublin|kroeg|mariaplaats 8|7
+-|Konnichi Wa|eten|mariaplaats 9|7
+woktogo|||mariaplaats 10|6
+-|Paloma|eten|mariaplaats 11|7
+-|Marie|eten|mariaplaats 14|7
+-|El Qatarijne|eten|mariaplaats 24|7
+-|Le Jardin|eten|mariaplaats 42|7
+-|Le Jardin|bloemen|mariaplaats 43|6
+-|Café Elize bij ‘t Plein|eten|mariaplaats 44|7
+bagels|||mariaplaats 48|6.5
+-|Broodnodig|eten|mariaplaats 49|7
+-|Jozef|eten|mariaplaats 50|7
+-|New Zealand Auckland|kleding|mariastraat 1|7
+-|Kimmade|snack|mariastraat 2|6
+-|Cafe 't College|koffie|mariastraat 3|6.5
+-|'t Zuiden|eten|mariastraat 4|7
+-|Meat & More|eten|mariastraat 8|7
+-|Run2Day|sport|mariastraat 10|8
+-|Optical Art|optiek|mariastraat 28|6
+-|JWLS|juwelier|mariastraat 30|5.5
+-|Uitspanning Boslust|eten|mariastraat 33|7
+-|O'panuozzo|eten|mariastraat 35|7
+-|Nonna Rosa|snack|mariastraat 37|6
+-|Leverage|kleding|mariastraat 39|7
+-|Magic Phone|telefoon|mariastraat 43|5
+-|Sushi & More|eten|mariastraat 45|7
+-|Pokemonster|speelgoed|mariastraat 47|7
+-|SPAR city|super|mariastraat 49|7
+-|Kaya2wielers|fietsen|merelstraat 35|8
+jumbo|||merelstraat 46|12
+-|Emmaus|kleding|mgr. van de weteringstraat 1|7
+-|G. van Nijendaal|juwelier|mgr. van de weteringstraat 26|5.5
+-|Live Today|bed|minrebroederstraat 6|8
+-|Mierla|kapper|minrebroederstraat 8|5.5
+-|Salon B|kapper|minrebroederstraat 13|5.5
+-|Arthur & Willemijn|kleding|minrebroederstraat 17|7
+-|Minre|kleding|minrebroederstraat 23|7
+-|New Tailor|kleding|minrebroederstraat 27|7
+-|Molencafé|koffie|molenpark 3|6.5
+-|Le Boutique|kleding|moskeeplein 1|7
+ah|||moskeeplein 87|12
+-|Kebap Factory|eten|moskeeplein 88|7
+-|De Fietsenwinkel Laag|fietsen|nachtegaalstraat 1|8
+-|Used Products|kringloop|nachtegaalstraat 3|9
+-|Pulles Schoenen|schoenen|nachtegaalstraat 5|7
+-|'t Vogelparadijs|dieren|nachtegaalstraat 6|7
+-|No. 8|koffie|nachtegaalstraat 8|6.5
+-|Kelly's Expat Shopping|super|nachtegaalstraat 9|7
+-|Torii|eten|nachtegaalstraat 9|7
+-|Maneki|eten|nachtegaalstraat 10|7
+-|Ekoplaza Foodmarqt|super|nachtegaalstraat 16|12
+-|Neo Nails|schoonheid|nachtegaalstraat 17|6
+-|Kingphone|telefoon|nachtegaalstraat 19|5
+kruidvat|||nachtegaalstraat 20|8
+-|Cees Temming|kapper|nachtegaalstraat 21|5.5
+-|Fier|kleding|nachtegaalstraat 23|7
+-|Marrone|kleding|nachtegaalstraat 26|7
+-|Momenti Food & Drinks|koffie|nachtegaalstraat 29|6.5
+-|Pearle|optiek|nachtegaalstraat 30|6
+-|Giant|fietsen|nachtegaalstraat 32|8
+-|Vis-à-vis|snack|nachtegaalstraat 33|5.5
+-|Wonderwoud|bloemen|nachtegaalstraat 34|6
+-|Roxy'79 Vintage|kleding|nachtegaalstraat 36|7
+-|Kinki Kappers|kapper|nachtegaalstraat 39|5.5
+-|Lanka Kitchen|eten|nachtegaalstraat 40|7
+-|Ad Hosman|bloemen|nachtegaalstraat 41|6
+-|Sundays|schoonheid|nachtegaalstraat 43|6
+hollandbarrett|||nachtegaalstraat 44|6
+-|Eye Wish|optiek|nachtegaalstraat 49|6
+-|Leuk! by Cleo|kleding|nachtegaalstraat 49|7
+-|Biowinkel|super|nachtegaalstraat 51|12
+-|Kok Fietsen|fietsen|nachtegaalstraat 51|8
+-|Vascobelo V-Bar|koffie|nachtegaalstraat 52|6.5
+-|Vlaamsch Broodhuis|bakker|nachtegaalstraat 54|6
+ah|||nachtegaalstraat 55|12
+-|Zuivelhoeve|kaas|nachtegaalstraat 56|5.5
+-|Schiffer|kapper|nachtegaalstraat 57|5.5
+shabu|||nachtegaalstraat 58|6
+-|30ML|koffie|nachtegaalstraat 61|6.5
+-|No-Hairs Studio|schoonheid|nachtegaalstraat 64|6
+-|Chatobi|slijter|nachtegaalstraat 65|6
+-|Barberstation Utrecht|kapper|nachtegaalstraat 66|5.5
+-|Wok & Noodle Bar|snack|nachtegaalstraat 68|6
+-|De Pizzabakkers|eten|nachtegaalstraat 70|7
+-|Allin supermarkt|super|nachtegaalstraat 71|6.5
+-|Vleck wijnen|slijter|nachtegaalstraat 72|6
+-|Torba Villa|bed|nachtegaalstraat 73|8
+-|De Gouden Schaar|naai|nachtegaalstraat 76|5.5
+-|Col'ers|kleding|nachtegaalstraat 79|7
+-|Fiets Markt Utrecht|fietsen|nachtegaalstraat 80|8
+-|OQ Fashion|kleding|nachtegaalstraat 81|7
+hema|||nachtegaalstraat 82|12
+bruna|||nachtegaalstraat 83|7
+petsplace|||nachtegaalstraat 84|7
+-|Release Laser Clinic|schoonheid|nachtegaalstraat 92|6
+barista|||neude 1|6.5
+-|Wijncafé Lefebvre|kroeg|neude 2|6.5
+-|Telusa|kringloop|neude 3|9
+-|The 5th|eten|neude 4|7
+-|JackRabbit|eten|neude 29|7
+-|'t Neutje|kroeg|neude 30|7
+-|Café Claire|kroeg|neude 31|7
+-|Le Journal|eten|neude 32|7
+-|Bierlokaal de Luifel|kroeg|neude 35|7
+-|De Beurs|kroeg|neude 37|7
+-|Museumcafé Centraal|koffie|nicolaaskerkhof 10|6.5
+-|Lemongrass|eten|nicolaasstraat 1|7
+-|Garage Van der Wind|auto|nicolaasweg 42|12
+-|Brommobiel Utrecht|auto|nicolaasweg 66|12
+-|Bakkerij Brandsma|bakker|nieuwe koekoekstraat 42|6
+-|Imani's Hair Salon|kapper|nieuwe koekoekstraat 101|5.5
+-|Pand 33|eten|nieuwegracht 33|7
+-|Moolenbeek|bakker|nieuwegracht 125|6
+-|Rubens Proeflokaal|kroeg|nieuwegracht 197|7
+-|Florin Utrecht|kroeg|nobelstraat 2|7
+-|030 Fietsen|fietsen|nobelstraat 3|8
+newyorkpizza|||nobelstraat 6|6
+-|Grand Café De Vrienden|kroeg|nobelstraat 8|6.5
+-|Santa Lucia|eten|nobelstraat 14|7
+-|Undo|schoonheid|nobelstraat 18|6
+-|de Goey-Koot|super|nobelstraat 20|6.5
+-|Lageto|eten|nobelstraat 24|7
+-|Napoli Pizza|eten|nobelstraat 26|7
+-|Kebap Paleis|snack|nobelstraat 28|6
+-|DOTshop|bed|nobelstraat 47|8
+-|Le Smash|snack|nobelstraat 143|6
+-|De Kappers|kapper|nobelstraat 153|5.5
+-|Popo|eten|nobelstraat 163|7
+-|'t Pandje|kroeg|nobelstraat 193|7
+-|Vivid|eten|nobelstraat 207|7
+-|LUCA IJssalon|ijs|nobelstraat 215|5.5
+-|Gilo's|eten|nobelstraat 221|7
+-|Cupp|eten|nobelstraat 239|7
+-|Beuntjes Feestcafé|kroeg|nobelstraat 243|6.5
+-|Bo Barbers|kapper|nobelstraat 263|5.5
+-|Helena Haarmode|kapper|nobelstraat 273|5.5
+-|Ginny|kroeg|nobelstraat 283|7
+-|Feestcafé de Kneus|kroeg|nobelstraat 303|6.5
+-|Snacksalon Abstede|snack|notebomenlaan 1|6
+-|Monsieur Moustache|kapper|oosterkade 1|5.5
+-|Orloff aan de kade|eten|oosterkade 18|7
+-|Cafeteria CHAO|snack|oude pijlsweerdstraat 72|6
+-|Café Weerdzicht|kroeg|oudegracht 1|7
+-|'t Zusje|eten|oudegracht 2|7
+-|Beichies|kapper|oudegracht 10|5.5
+-|Hair by Lisa|kapper|oudegracht 24|5.5
+-|S.S.R-N.U.|kroeg|oudegracht 32|7
+-|Café Kalff|kroeg|oudegracht 47|6.5
+-|De Zwarte Vosch|eten|oudegracht 48|7
+-|vandeStreek|eten|oudegracht 50|7
+-|Moon Hairsalon|kapper|oudegracht 56|5.5
+-|Ponzu|eten|oudegracht 59|7
+-|Balkan Grill Boro|eten|oudegracht 63|7
+-|Bodytalk|kroeg|oudegracht 64|6.5
+-|Hairmonk|kapper|oudegracht 70|5.5
+-|Umami|eten|oudegracht 74|7
+scapino|||oudegracht 83|7
+solow|||oudegracht 89|11
+-|'t Koffieboontje|koffie|oudegracht 92|6.5
+-|Kasteel Oudaen|eten|oudegracht 99|7
+-|Bar Patine|eten|oudegracht 101|7
+-|Venezia|ijs|oudegracht 105|5.5
+only|||oudegracht 105|7
+-|Lit. English Bookshop|boeken|oudegracht 107|7
+-|E&co|cadeau|oudegracht 109|6.5
+hunkemoller|||oudegracht 111|7
+-|Amac|elektro|oudegracht 112|6
+-|Broese|boeken|oudegracht 112|7
+-|Søstrene Grene|cadeau|oudegracht 112|6.5
+-|Rejoes|kleding|oudegracht 113|7
+-|Coef|kleding|oudegracht 114|7
+-|Off Smash|snack|oudegracht 116|6
+-|Just Brands|kleding|oudegracht 117|7
+-|Flying Tiger Copenhagen|discount|oudegracht 118|11
+shoeby|||oudegracht 121|7
+-|Toastable|eten|oudegracht 122|7
+-|République|kleding|oudegracht 123|7
+-|Sissy-Boy|kleding|oudegracht 124|7
+-|Manfield|schoenen|oudegracht 125|7
+annavantoor|||oudegracht 127|7
+-|Uniqlo|kleding|oudegracht 129|7
+-|Broodje Mario|snack|oudegracht 130|6
+nelson|||oudegracht 131|7
+-|Broodje Ben|snack|oudegracht 133|6
+-|Pracht.nl|juwelier|oudegracht 133|5.5
+-|Quignon|koffie|oudegracht 134|6.5
+-|Suspicious|kleding|oudegracht 135|7
+-|IJssalon Pistacchio|ijs|oudegracht 136|5.5
+-|Il Pozzo|eten|oudegracht 136|7
+mcdonalds|||oudegracht 136|6
+-|Toque Toque|eten|oudegracht 138|7
+-|Foot Locker|schoenen|oudegracht 139|7
+-|Café Flater|kroeg|oudegracht 140|7
+-|Brandy Melville|kleding|oudegracht 141|7
+-|De Heerenkamer|kleding|oudegracht 142|7
+-|Mahanakorn|eten|oudegracht 142|7
+only|||oudegracht 143|7
+-|The North Face|kleding|oudegracht 144|7
+-|Profuomo|kleding|oudegracht 145|7
+-|TK Maxx|warenhuis|oudegracht 147|12
+-|Takumi Ramen Noodles|eten|oudegracht 148|7
+cottonclub|||oudegracht 149|7
+-|& Other Stories|kleding|oudegracht 151|7
+mango|||oudegracht 153|7
+-|Urban Outfitters|kleding|oudegracht 156|7
+-|Winkel van Sinkel|eten|oudegracht 158|7
+kruidvat|||oudegracht 161|8
+normal|||oudegracht 163|8
+-|Subdued|kleding|oudegracht 165|7
+-|Olijf Lingerie en Badmode|kleding|oudegracht 166|7
+-|Jan de Winter|kroeg|oudegracht 170|7
+-|Oakberry Açaí bowls|snack|oudegracht 171|6
+-|Pizza Beppe|eten|oudegracht 178|7
+-|Cacao|snoep|oudegracht 179|5.5
+-|Le Bibelot|eten|oudegracht 181|7
+-|Tante Lien|snack|oudegracht 186|6
+-|Sûr Atelier|kleding|oudegracht 187|7
+-|Sluijsmans|juwelier|oudegracht 188|5.5
+-|SECONDSAS|kleding|oudegracht 193|7
+-|The Splendid|boeken|oudegracht 194|7
+-|Kafé België|kroeg|oudegracht 196|7
+-|Kinki Kappers|kapper|oudegracht 198|5.5
+-|Nonna Rosa|snack|oudegracht 200|6
+-|Jason King|kleding|oudegracht 201|7
+-|Stripwinkel Blunder|boeken|oudegracht 203|7
+-|Republic Dutch|fietsen|oudegracht 204|8
+-|Knock Out Comedy Club|koffie|oudegracht 205|6.5
+-|Episode|kleding|oudegracht 206|7
+-|Ndujame|eten|oudegracht 210|7
+-|Nón Lá|eten|oudegracht 212|7
+-|Daebak Korean BBQ|eten|oudegracht 214|7
+-|Prinses en Erwtje|kleding|oudegracht 220|7
+-|Blackbird|koffie|oudegracht 222|6.5
+-|Sisters|kleding|oudegracht 224|7
+-|Hinderickx & Winderickx|boeken|oudegracht 234|7
+-|Moksi & Tandoori|snack|oudegracht 235|6
+-|Union House|eten|oudegracht 245|7
+-|De Arm|boeken|oudegracht 247|7
+-|Kameel|bakker|oudegracht 249|6
+-|Paper Moon Books|boeken|oudegracht 254|7
+-|De Arm|bed|oudegracht 255|8
+-|Champions Sports & Grill|eten|oudegracht 261|7
+-|Raphia|schoenen|oudegracht 268|7
+-|Restaurant 273|eten|oudegracht 273|7
+-|Kringloopwinkel De Arm|kringloop|oudegracht 274|9
+-|Aan de gracht|kapper|oudegracht 276|5.5
+-|Toko Pedis|snack|oudegracht 277|6
+-|'t Oude Pothuys|kroeg|oudegracht 279|7
+-|Zizo|koffie|oudegracht 281|6.5
+-|Groeten Uit|boeken|oudegracht 284|7
+-|Cafca|koffie|oudegracht 302|6.5
+-|Maring Tweewielers|fietsen|oudegracht 322|8
+-|Café de Morgenster|kroeg|oudegracht 323|6.5
+-|Velvet Hair & Vintage|kapper|oudegracht 325|5.5
+-|Sarah Elisa Store|kleding|oudegracht 352|7
+-|De keuken van KEEK|bakker|oudegracht 362|6
+-|Things I Like|kleding|oudegracht 364|7
+-|PC-Koning|elektro|oudegracht 378|6
+-|Vollers 386|kleding|oudegracht 386|7
+-|The Malt Vault|kroeg|oudegracht aan de werf 54|6.5
+-|Kimmade|eten|oudegracht aan de werf 61|7
+-|Happ's|eten|oudegracht aan de werf 73|7
+-|BoulesBitesBar|kroeg|oudegracht aan de werf 83|6.5
+-|La Cantina Di David|eten|oudegracht aan de werf 88|7
+-|Taverna|eten|oudegracht aan de werf 101|7
+-|Rum Club|eten|oudegracht aan de werf 109|7
+-|De Muntkelder|eten|oudegracht aan de werf 112|7
+-|Bistro aan de Werf|eten|oudegracht aan de werf 114|7
+-|Fusta d'Oro|eten|oudegracht aan de werf 115|7
+-|Osteria Emilia|eten|oudegracht aan de werf 121|7
+-|De Werfkring|eten|oudegracht aan de werf 123|7
+-|Beers & Barrels|eten|oudegracht aan de werf 125|7
+-|El Borne|eten|oudegracht aan de werf 127|7
+-|Los Argentinos|eten|oudegracht aan de werf 127|7
+-|Broadway|eten|oudegracht aan de werf 139|7
+-|Mej. Janssen|eten|oudegracht aan de werf 143|7
+-|Kartoffel|eten|oudegracht aan de werf 145|7
+-|Saffraan|eten|oudegracht aan de werf 146|7
+-|Gauchos|eten|oudegracht aan de werf 150|7
+-|Taste of India|eten|oudegracht aan de werf 153|7
+-|Club Maggy|kroeg|oudegracht aan de werf 154|6.5
+-|Silk Road Utrecht|eten|oudegracht aan de werf 159|7
+-|Sarban|eten|oudegracht aan de werf 161|7
+-|River Kwai|eten|oudegracht aan de werf 186|7
+-|Chillz|eten|oudegracht aan de werf 213|7
+-|Maracuya|koffie|oudegracht aan de werf 245|6.5
+-|De Arm|kringloop|oudegracht aan de werf 270|9
+-|De Arm|fietsen|oudegracht aan de werf 274|8
+ah|||oudenoord 1|12
+-|Servaas|kapper|oudenoord 285|5.5
+-|Warung Tresno|eten|oudenoord 422|7
+-|The Society Shop|kleding|oudkerkhof 2|7
+-|Veltman Liesting|kleding|oudkerkhof 3|7
+-|Casanova Milano|kleding|oudkerkhof 5|7
+-|Kwartier|cadeau|oudkerkhof 7|6
+-|Tess V|kleding|oudkerkhof 8|7
+-|San Siro|eten|oudkerkhof 9|7
+-|Margaret Wines|slijter|oudkerkhof 10|6
+-|Morpheus|bed|oudkerkhof 11|8
+-|Pauw|kleding|oudkerkhof 12|7
+-|Lens|optiek|oudkerkhof 15|6
+-|DailyPokebowl|snack|oudkerkhof 16|6
+-|Fashionomi|kleding|oudkerkhof 18|7
+-|Histoire|bed|oudkerkhof 20|8
+-|Van Bruggen|juwelier|oudkerkhof 22|5.5
+-|Bolia|bed|oudkerkhof 25|8
+-|Shoesme|schoenen|oudkerkhof 26|7
+-|Hästens|bed|oudkerkhof 27|8
+-|Loetje|eten|oudkerkhof 29|7
+-|Rob Peetoom|kapper|oudkerkhof 31|5.5
+-|Eyeconic Optiek|optiek|oudkerkhof 32|6
+-|Suitsupply|kleding|oudkerkhof 35|7
+-|Nieuwe Dikke Dries|koffie|oudkerkhof 36|6.5
+-|Broekmans & van Poppel|boeken|oudkerkhof 38|7
+-|Kapsalon Kanal|kapper|oudkerkhof 42|5.5
+cubanita|||oudkerkhof 44|7
+-|Soap Treatment Store|schoonheid|oudkerkhof 48|6
+-|Rachmaninoff Wonen|bed|oudkerkhof 53|8
+-|JJ's Pizzeria|snack|oudwijkerdwarsstraat 98|6
+-|Ying Bin|snack|oudwijkerdwarsstraat 105|6
+-|Cafetaria Oudwijk|snack|oudwijkerdwarsstraat 157|6
+-|JEU de boules bar|eten|paardenveld 3|7
+-|Broodnodig|bakker|paardenveld 5|6
+-|Kok Fietsen Werkplaats|fietsen|parkstraat 159|8
+-|SushiPoint|eten|pasteurstraat 1|7
+-|Sunshine|eten|pauwstraat 11|7
+-|City Treatment|schoonheid|plompetorengracht 6|6
+-|Hayai Sushi|snack|poortstraat 35|6
+-|Soen Wah Bestaria|snack|poortstraat 35|6
+-|Koffie75|koffie|poortstraat 75|6.5
+-|Roberto's Gelato|ijs|poortstraat 93|5.5
+-|Het Gouden Glas|slijter|poortstraat 100|6
+-|Verhoeff|bakker|poortstraat 104|6
+-|Cafetaria Chi|snack|poortstraat 106|6
+ah|||potterstraat 1|12
+-|De Oaseboom|eten|potterstraat 2|7
+sportsdirect|||potterstraat 2|8
+-|Meneer Potter|koffie|potterstraat 3|6.5
+-|Super Bros|eten|potterstraat 6|7
+dominos|||potterstraat 12|6
+-|9ijs|koffie|potterstraat 14|6.5
+-|Mojo|eten|potterstraat 20|7
+-|Maydonoz Döner|snack|potterstraat 22|6
+-|La Costa|schoonheid|potterstraat 30|6
+-|Ten Beste|snack|predikherenstraat 2|6
+-|De Prediker|kroeg|predikherenstraat 9|6.5
+-|Nova Hair Beauty|kapper|predikherenstraat 10|5.5
+-|Juta|kleding|predikherenstraat 16|7
+-|Wijnbar VinVin|kroeg|predikherenstraat 19|6.5
+-|Do belo|eten|predikherenstraat 21|7
+-|De Neude Bike|fietsen|predikherenstraat 23|8
+-|Grow hairsalon|kapper|predikherenstraat 24|5.5
+-|Parkcafé Utrecht|eten|prins hendriklaan 2|7
+-|IJssalon Vorst|ijs|prins hendriklaan 4|5.5
+-|Bloemenkiosk Tom den Daas|bloemen|prinsesselaan 1|6
+-|Le Clochard|eten|ridderhofstad 2|7
+-|De KOOPman|kleding|rijnkade 5|7
+-|Primark|kleding|rijnkade 5|7
+-|Smyths Toys Superstores|speelgoed|rijnkade 5|7
+jumbo|||rijnkade 6|12
+-|Efsane Istanbul|kapper|riouwstraat 64|5.5
+-|Meishi|eten|rozenstraat 13|7
+-|Stathe|koffie|rozenstraat 15|6.5
+-|Héron|eten|schalkwijkstraat 28|7
+-|Annie's Barbershop|kapper|schoutenstraat 2|5.5
+-|Foxie|kleding|schoutenstraat 3|7
+-|Ballpark|kleding|schoutenstraat 4|7
+-|Perfect kledingreparatie|naai|schoutenstraat 5|5.5
+-|De droom van Utrecht|cadeau|schoutenstraat 6|6
+-|Bern|kleding|schoutenstraat 8|7
+-|Kapsalon Kelly's|kapper|schoutenstraat 9|5.5
+-|PRIME|schoenen|schoutenstraat 11|7
+-|Bigoli|snack|schoutenstraat 12|6
+-|Kurz|kapper|schoutenstraat 13|5.5
+-|La Palmerie|kleding|schoutenstraat 14|7
+-|Burgerbar|snack|schoutenstraat 15|6
+-|Vegitalian|eten|schoutenstraat 17|7
+-|MaBelle|kapper|schoutenstraat 21|5.5
+-|Sirtaki|eten|servetstraat 1|7
+-|Steven Sterk|boeken|servetstraat 3|7
+-|Dimitri Petit|snack|servetstraat 4|6
+-|Vanneau Espresso Utrecht|koffie|servetstraat 6|6.5
+-|FLFL|eten|servetstraat 10|7
+-|Gallery Salon Studios|schoonheid|smakkelaarshoek 5|6
+-|Who Ayam|eten|smakkelaarshoek 20|7
+-|Conemans|kleding|springweg 6|7
+-|c r i s|kleding|springweg 7|7
+-|Zolamanola|kleding|springweg 10|7
+-|Sim Son|kapper|springweg 12|5.5
+-|Rood en Bloem|bloemen|springweg 14|6
+-|Keek|koffie|springweg 16|6.5
+-|Hs Juwelier|juwelier|springweg 18|5.5
+-|De Bruijn|kapper|springweg 20|5.5
+-|Goeie Louisa|eten|springweg 21|7
+-|Atelier 224|juwelier|springweg 22|5.5
+-|Jouw Haar|kapper|springweg 62|5.5
+-|Blauw|eten|springweg 64|7
+-|Salus|schoonheid|springweg 115|6
+-|Kringloop van Nu|kringloop|st.-jacobsstraat 12|9
+-|Chiqueolatte|koffie|st.-jacobsstraat 101|6.5
+-|Achterop|fietsen|st.-jacobsstraat 201|8
+-|Bouchra's Hairstyling|kapper|st.-jacobsstraat 209|5.5
+-|Musa's place|snack|st.-jacobsstraat 247|6
+-|Smit Kappers|kapper|st.-jacobsstraat 297|5.5
+-|Feestwinkel Witbaard|cadeau|st.-jacobsstraat 299|6
+-|Veg Nation|eten|st.-jacobsstraat 323|7
+-|Humphrey's|eten|stadhuisbrug 3|7
+-|STACH|koffie|stadsplateau 2|6.5
+bakkerbart|||stationsdwarsstraat 23|6
+-|Bistrot Centraal|eten|stationshal 2|7
+-|Lebkov|snack|stationshal 2|6
+-|Bistrot Utrecht Centraal|eten|stationshal 3|7
+-|Coco & Sebas|snoep|stationshal 3|5.5
+bakkerbart|||stationshal 3|6
+starbucks|||stationshal 3|6.5
+-|Julia's|snack|stationshal 4|6
+-|Pad Thai|snack|stationshal 4|6
+-|Salsa Shop|eten|stationshal 4|7
+-|Tea Guys|koffie|stationshal 5|6.5
+bruna|||stationshal 5|7
+etos|||stationshal 5|8
+-|'t Koffiehuis|koffie|stationshal 6|6.5
+-|Bar Beton|kroeg|stationshal 6|6.5
+hema|||stationshal 6|12
+-|The Döner Company|snack|stationshal 7|6
+ah|||stationshal 8|7
+starbucks|||stationshal 8|6.5
+-|Bar Beton|eten|stationshal 9|7
+bakkerbart|||stationshal 11|6
+-|Sissy-Boy|kleding|stationshal 12|7
+-|Victoria's Secret|kleding|stationshal 12|7
+-|BLOEM!|bloemen|stationshal 13|6
+ah|||stationshal 18|7
+-|FLFL Centraal|snack|stationspassage 7|6
+-|Smullers|snack|stationspassage 7|6
+burgerking|||stationspassage 7|6
+-|Hoi Anh|eten|stationspassage 9|7
+-|Haarfijn Kappers|kapper|stationspassage 10|5.5
+-|Eazie|snack|stationsplein 2|6
+-|Vapiano|eten|stationsplein 4|7
+-|Manneken Pis|snack|stationsplein 6|6
+-|The Döner Company|snack|stationsplein 6|6
+kfc|||stationsplein 8|6
+-|Takumi|eten|stationsplein 12|7
+-|Seoul Sista|eten|stationsplein 18|7
+-|Five Guys|snack|stationsplein 20|6
+-|The Seafood Bar|eten|stationsplein 22|7
+ah|||stationsplein 24|12
+-|Itoshii Osaka|eten|stationsplein 83|7
+subway|||stationsplein 84|6
+-|Ekmekci|eten|stationsplein 85|7
+-|Vela Cha Thai|koffie|steenweg 1|6.5
+-|Manneken Pis|snack|steenweg 2|6
+-|Crumble Crush|koffie|steenweg 3|6.5
+-|Broodje Ben|snack|steenweg 4|6
+-|Boutique Susanne|kleding|steenweg 5|7
+-|Leonidas|snoep|steenweg 7|5.5
+grandoptical|||steenweg 8|6
+-|Sophie Stone|kleding|steenweg 11|7
+-|Hip voor de Heb|kleding|steenweg 12|7
+-|Omoda|kleding|steenweg 13|7
+-|Purday|kleding|steenweg 14|7
+-|Sam Friday|kleding|steenweg 15|7
+-|Omoda|schoenen|steenweg 17|7
+-|Silly's Store|kleding|steenweg 18|7
+-|The Lekker Store|super|steenweg 22|7
+-|Boutique Venus|kleding|steenweg 23|7
+-|Official Souvenir Store|cadeau|steenweg 24|6
+-|W&G designs & styling|kleding|steenweg 27|7
+-|Madaq|snoep|steenweg 28|5.5
+-|Swan Market Store|cadeau|steenweg 29|6
+-|Claudia Sträter|kleding|steenweg 34|7
+-|Nails by Huong|schoonheid|steenweg 35|6
+-|Copper Branch|koffie|steenweg 37|6.5
+-|Guts & Gusto|kleding|steenweg 38|7
+-|Sissy-Boy|kleding|steenweg 40|7
+-|Thom Broekman|kleding|steenweg 42|7
+-|Gents|kleding|steenweg 43|7
+-|Mr. Dam Bánh Mì|snack|steenweg 48|6
+-|Zumo|kleding|steenweg 49|7
+-|JD Sports|sport|steenweg 51|8
+-|Catch Up|schoenen|steenweg 54|7
+-|Potaé|snack|steenweg 56|6
+hema|||steenweg 59|12
+-|GaborStore|schoenen|steenweg 64|7
+-|Schaap en Citroen|juwelier|steenweg 65|5.5
+-|Swarovski|juwelier|steenweg 67|5.5
+-|Foot Locker|schoenen|steenweg 68|7
+etos|||steenweg 72|8
+-|Diez X|kapper|strosteeg 2|5.5
+-|Savannah Bay|boeken|telingstraat 13|7
+-|Your Look|kapper|tolsteegbarrière 1|5.5
+-|De Poort|kroeg|tolsteegbarrière 2|7
+-|Louis Hartloopercomplex|eten|tolsteegbrug 1|7
+-|Ledig Erf|kroeg|tolsteegbrug 3|7
+-|Zala's|eten|trans 7|7
+-|Lemongrass|eten|tulpstraat 27|7
+etos|||twijnstraat 2|8
+gallgall|||twijnstraat 2|6
+-|Café Lijn 4|kroeg|twijnstraat 3|7
+bagels|||twijnstraat 5|6.5
+-|Maats Cycling Culture|fietsen|twijnstraat 7|8
+-|Stael|koffie|twijnstraat 9|6.5
+ah|||twijnstraat 10|12
+-|Zero Zer0.0|slijter|twijnstraat 11|6
+-|La Delizia|snack|twijnstraat 13|6
+-|Papi's comfort kitchen|eten|twijnstraat 15|7
+-|Ambachtshuis Twijntje|schoenen|twijnstraat 18|7
+-|Cafetaria Tang|snack|twijnstraat 19|6
+lapiazza|||twijnstraat 22|5.5
+-|KEEK|eten|twijnstraat 23|7
+-|Visjes|snack|twijnstraat 24|5.5
+-|Grapedistrict|slijter|twijnstraat 26|6
+-|Vlaamsch Broodhuys|bakker|twijnstraat 34|6
+-|Transit|kleding|twijnstraat 36|7
+-|Mooi en Belle|cadeau|twijnstraat 37|6.5
+-|Yum Saap|eten|twijnstraat 40|7
+-|Kira Nails|schoonheid|twijnstraat 41|6
+-|Stichtse Taveerne|kroeg|twijnstraat 43|7
+-|Barbier Rogier|kapper|twijnstraat 47|5.5
+-|Ekoplaza|super|twijnstraat 48|12
+-|Sus&So|kleding|twijnstraat 49|7
+-|De Korenschoof|bloemen|twijnstraat 50|6
+-|Toni & Guy|kapper|twijnstraat 51|5.5
+keurslager|||twijnstraat 52|6
+-|Farina|kaas|twijnstraat 53|5.5
+-|Kat en Bakkie|dieren|twijnstraat 54|7
+-|Fritzza|snack|twijnstraat 55|6
+-|Kortjakje|kleding|twijnstraat 56|7
+-|Léo Léo|eten|twijnstraat 58|7
+-|Sus Goudsmeden|juwelier|twijnstraat 59|5.5
+-|Mimbre|kaas|twijnstraat 61|5.5
+-|Meneer Smakers|eten|twijnstraat 62|7
+-|Persepolis|super|twijnstraat 63|6.5
+-|De Pizzabakkers|eten|twijnstraat 65|7
+-|Kazerij Stalenhoef|kaas|twijnstraat 67|5.5
+-|GURUS|kleding|twijnstraat 69|7
+-|Japanse head spa|schoonheid|twijnstraat 71|6
+-|Losjes|kapper|twijnstraat 73|5.5
+-|Za'atar|eten|twijnstraat 75|7
+-|Harman Atelier|cadeau|twijnstraat 77|6
+-|IJs & Zopie|ijs|twijnstraat 79|5.5
+-|De Heeren van Leeuw|eten|twijnstraat aan de werf 4|7
+-|Guusjes|eten|van 's-gravesandestraat 27|7
+-|'t Kippegie|eten|van asch van wijckskade 26|7
+-|Barbershop Eighty-Eight|kapper|van der goesstraat 88|5.5
+-|Nefertiti|snack|van humboldtstraat 127|6
+-|Longhorn|eten|van sijpesteijnkade 1|7
+-|O'Panuozzo|eten|van sijpesteijnkade 15|7
+-|Atithi|eten|van sijpesteijnkade 27|7
+-|Goesting|eten|veeartsenijpad 150|7
+-|Fico|eten|veilinghavenkade 14|7
+-|Restaurant FEU|eten|veilinghavenkade 59|7
+-|IXI|eten|veilinghavenkade 135|7
+-|Beers & Barrels|eten|veilinghavenkade 177|7
+-|De Waarde|kringloop|veilingstraat 10|9
+-|Beads & basics|juwelier|vinkenburgstraat 3|5.5
+-|Bottles & Booze|slijter|vinkenburgstraat 6|6
+-|Interglobe|boeken|vinkenburgstraat 7|7
+-|Dynasthee|koffie|vinkenburgstraat 9|6.5
+-|Dapp Frietwinkel|snack|vinkenburgstraat 10|6
+-|Mooi|kleding|vinkenburgstraat 12|7
+-|Pinokkio|speelgoed|vinkenburgstraat 14|7
+-|Moak|eten|vinkenburgstraat 15|7
+fatphills|||vinkenburgstraat 17|7
+-|Hawaiian Poké Bowl|snack|vinkenburgstraat 19|6
+-|Sojubar|eten|vinkenburgstraat 20|7
+-|Daan's Drinks|slijter|vismarkt 2|6
+-|'t Souveniertje|cadeau|vismarkt 3|6
+-|Coffee Company|koffie|vismarkt 4|6.5
+-|Cheese & More by Henri|kaas|vismarkt 8|5.5
+-|Aleph|boeken|vismarkt 9|7
+-|Suitable|kleding|vismarkt 11|7
+-|Graaf Floris|eten|vismarkt 13|7
+-|Toetje|koffie|vismarkt 14|6.5
+-|Paviljoen de Dom|eten|vismarkt 15|7
+-|Soep-er|snack|vismarkt 16|6
+-|My Silver|juwelier|vismarkt 18|5.5
+-|The Seed|eten|vismarkt 19|7
+-|Florent|eten|visschersplein 75|7
+-|Darna Petit|eten|vleutenseweg 50|7
+-|Melinda|schoonheid|vleutenseweg 54|6
+-|Studio Sugarsnap|eten|vleutenseweg 76|7
+-|Pitot|eten|vleutenseweg 95|7
+-|Aldeech Barber Shop|kapper|vleutenseweg 105|5.5
+-|Pizza Beppe|eten|vleutenseweg 124|7
+-|Carabonita|kapper|vleutenseweg 167|5.5
+-|Koffie en ik|koffie|vleutenseweg 169|6.5
+-|Blue Tomato|kleding|voor clarenburg 1|7
+-|LOX|koffie|voor clarenburg 2|6.5
+-|Cafe De Binnenstad|kroeg|voor clarenburg 4|7
+-|Xin Chào|eten|voor clarenburg 6|7
+-|Club Claar|kroeg|voor clarenburg 7|6.5
+-|Luc.|eten|voor clarenburg 8|7
+subway|||voorstraat 1|6
+-|Hill lichtstudio|cadeau|voorstraat 3|6
+-|Café Voortuin|kroeg|voorstraat 4|6.5
+-|Rokkostuum huren|kleding|voorstraat 5|7
+-|Blackfish|kleding|voorstraat 6|7
+-|Eazie|snack|voorstraat 8|6
+-|Nachtleven|bed|voorstraat 9|8
+-|De achtertuin|kroeg|voorstraat 10|6.5
+-|Ten Beste Corner|snack|voorstraat 12|6
+-|Koenraad|eten|voorstraat 14|7
+-|030 Salon|kapper|voorstraat 15|5.5
+-|Le french café|eten|voorstraat 16|7
+-|Dogma|snack|voorstraat 17|6
+-|The Happiness Cafe|koffie|voorstraat 20|6.5
+-|Maesons|kapper|voorstraat 21|5.5
+etos|||voorstraat 22|8
+-|Anan|eten|voorstraat 23|7
+-|Celil CityBike|fietsen|voorstraat 24|8
+-|Sipan style|kapper|voorstraat 26|5.5
+gallgall|||voorstraat 27|6
+-|Flashdance|kleding|voorstraat 28|7
+-|Sanju Ramen|eten|voorstraat 29|7
+-|GGULMAT|snack|voorstraat 30|6
+-|Giensch|kleding|voorstraat 31|7
+-|Kapsalon Venice|kapper|voorstraat 33|5.5
+-|O'Panuozzo|eten|voorstraat 34|7
+-|Number nine|kleding|voorstraat 37|7
+ah|||voorstraat 38|12
+-|Kadotche|cadeau|voorstraat 41|6
+-|Vlaamsch Broodhuys|bakker|voorstraat 42|6
+-|Kapsalon Sunny|kapper|voorstraat 43|5.5
+-|Fleurié|schoonheid|voorstraat 45|6
+-|The Village Coffee & Music|koffie|voorstraat 46|6.5
+-|Puha|kleding|voorstraat 48|7
+-|Sussies Vintage|kleding|voorstraat 50|7
+-|Over de Vloer|bouw|voorstraat 51|8
+-|SLA Utrecht|eten|voorstraat 52|7
+-|I Love Sushi|eten|voorstraat 54|7
+-|Buitengewoon bloemen|bloemen|voorstraat 55|6
+-|Champañeria Los Amigos|eten|voorstraat 56|7
+-|Thai Pink Elephant|eten|voorstraat 57|7
+-|De Pizzabakkers|eten|voorstraat 58|7
+-|Appel & Ei|kringloop|voorstraat 61|9
+-|Mr Jack's|eten|voorstraat 61|7
+-|Ana's meze & mangal|snack|voorstraat 62|6
+-|Kyushu|eten|voorstraat 66|7
+-|Saigon|eten|voorstraat 68|7
+-|ACU|kroeg|voorstraat 71|7
+-|Grillroom Huzur|snack|voorstraat 74|6
+-|Laveno|snack|voorstraat 75|6
+-|Babby's Kitchen|snack|voorstraat 76|6
+-|Gys|eten|voorstraat 77|7
+-|Loft 88|eten|voorstraat 80|7
+-|BeBeautiful|kapper|voorstraat 82|5.5
+-|Taco Mundo|snack|voorstraat 83|6
+-|Visjes|snack|voorstraat 84|5.5
+-|Yourstyle|kleding|voorstraat 86|7
+-|Sam Juwelier|juwelier|voorstraat 88|5.5
+-|Bar Josefien|kroeg|voorstraat 96|7
+-|Blendhouse|eten|voorstraat 100|7
+-|Ulu|eten|voorstraat 102|7
+-|Pappas|kapper|voorstraat 106|5.5
+-|De Ontdekking|koffie|voorstraat 110|6.5
+iciparis|||vredenburg 2|6
+douglas|||vredenburg 3|6
+-|Pull & Bear|kleding|vredenburg 4|7
+-|Cosmo Hairstyling|kapper|vredenburg 8|5.5
+-|Delete|schoonheid|vredenburg 8|6
+-|Rejoes|kleding|vredenburg 9|7
+kruidvat|||vredenburg 9|8
+kfc|||vredenburg 13|6
+-|WE|kleding|vredenburg 15|7
+-|Bomont|kleding|vredenburg 17|7
+-|Takumi|eten|vredenburg 21|7
+-|30ML|koffie|vredenburg 23|6.5
+-|Urban Asian|eten|vredenburg 25|7
+-|De Klub|eten|vredenburg 26|7
+-|Thrift Tale|kleding|vredenburg 27|7
+-|Anjappar|eten|vredenburg 28|7
+-|Het Zwarte Fietsenplan|fietsen|vredenburg 29|8
+-|Lucy Lou|eten|vredenburg 30|7
+-|Kloek|eten|vredenburg 31|7
+-|Local Heroes|kapper|vredenburg 33|5.5
+-|Place|eten|vredenburg 35|7
+-|Nami|eten|vredenburg 36|7
+-|Namaskar|eten|vredenburg 38|7
+-|Café Vredenburg|kroeg|vredenburg 39|7
+-|De Utrechter|eten|vredenburg 40|7
+-|ANNA Pancakes|eten|vredenburg 151|7
+-|Blue Phone|telefoon|vredenburg 152|5
+-|Razzle|ijs|vredenburg 154|5.5
+-|Manneken Pis|snack|vredenburg 155|6
+-|Belicio Cheats|snack|vredenburg 157|6
+-|Danel|eten|vredenburgkade 11|7
+-|Het Gegeven Paard|eten|vredenburgkade 11|7
+-|Bershka|kleding|vredenburgpassage 5|7
+-|Manfield|schoenen|vredenburgpassage 8|7
+-|The Gyros Bar|snack|vredenburgpassage 10|6
+-|Clean Korean Skincare|schoonheid|vredenburgplein 2|6
+ah|||vredenburgplein 4|7
+-|Rejoes|kleding|vredenburgplein 9|7
+-|Nail Nha|schoonheid|vredenburgplein 41|6
+-|OoitenNooit|kleding|wagenstraat 28|7
+-|Café Elize bij ‘t Spoor|koffie|wagenstraat 50|6.5
+-|Ouwe Dikke Dries|kroeg|waterstraat 32|7
+-|Bar Bet|eten|wed 1|7
+-|Madeleine|koffie|wed 3|6.5
+-|Sea Salt saloon|eten|wed 3|7
+-|Vakgarage Autoweerd|garage|weerdsingel o.z. 42|9
+-|Desi & Dutch|eten|weerdsingel w.z. 8|7
+-|CycleWorks|fietsen|weerdsingel w.z. 18|8
+-|De Utrechtse Boekenbar|boeken|westerkade 2|7
+-|Studio Hübsch|kapper|westerkade 8|5.5
+-|Kinderwinkel Westerkade|speelgoed|westerkade 19|7
+-|Kounosuke|eten|westerkade 27|7
+-|Koffie Leute Brauhaus|koffie|westerkade 30|6.5
+-|Hizi Hair|kapper|westerstraat 15|5.5
+-|Restaurant Wilhelminapark|eten|wilhelminapark 65|7
+-|Achter de koekoek|kroeg|willem van noortstraat 1|7
+-|Cafetaria Sakis|snack|willem van noortstraat 63|6
+-|Sumventure|kroeg|willem van noortstraat 65|6.5
+-|Rocking Chair|koffie|willem van noortstraat 88|6.5
+-|Fraai|koffie|willem van noortstraat 90|6.5
+-|Broekman Interieurs|cadeau|willem van noortstraat 125|6.5
+-|Broodje van Martin|snack|willemstraat 4|6
+-|Utrecht Ramen|eten|willemstraat 9|7
+-|Café 't Oude Pierement|kroeg|willemstraat 10|7
+-|Café Ome Willem|kroeg|willemstraat 12|7
+-|Shanghai Kapsalon|kapper|willemstraat 16|5.5
+-|Willemstraat Bike|fietsen|willemstraat 22|8
+-|Oerania Kledingreparatie|naai|willemstraat 23|5.5
+-|Tante C|kapper|willemstraat 41|5.5
+-|Black Brew|koffie|willemstraat 55|6.5
+-|No vintage phobia|kringloop|willemstraat 57|9
+-|Beau Rivage|kapper|willemstraat 59|5.5
+-|Spaghetteria|eten|wittevrouwensingel 44|7
+-|Bakkerswinkel Utrecht|bakker|wittevrouwenstraat 2|6
+-|Dodici|eten|wittevrouwenstraat 12|7
+-|Pampalini|koffie|wittevrouwenstraat 14|6.5
+-|Chop Chop|snack|wittevrouwenstraat 17|6
+-|Kasvio|eten|wittevrouwenstraat 22|7
+-|De Pers|super|wittevrouwenstraat 26|6.5
+-|House of Lush|kapper|wittevrouwenstraat 32|5.5
+-|Maestro|kapper|wittevrouwenstraat 36|5.5
+-|Gouden schaar|naai|wittevrouwenstraat 38|5.5
+-|Mr Sushi|snack|wittevrouwenstraat 40|6
+-|Beagle Bikes|fietsen|wittevrouwenstraat 42|8
+-|Soek Thai|eten|wolff en dekenplein 8|7
+-|Eleven Zomerbar|kroeg|wolvenplein 58|7
+-|Birkenstock|schoenen|zadelstraat 1|7
+-|Have a Roll|bakker|zadelstraat 4|6
+-|YAYA|kleding|zadelstraat 5|7
+-|Steppin' Out|kleding|zadelstraat 6|7
+-|Adore Yourself|kleding|zadelstraat 9|7
+-|ICI Ramen Tepan|eten|zadelstraat 10|7
+-|Catwalk Junkie|kleding|zadelstraat 12|7
+-|Norman|kleding|zadelstraat 14|7
+-|SpillTheTea|koffie|zadelstraat 15|6.5
+-|Vintage Island|kleding|zadelstraat 16|7
+-|Manelli|schoenen|zadelstraat 19|7
+-|Rabarber|eten|zadelstraat 20|7
+-|Leer Boetiek|kleding|zadelstraat 21|7
+-|BijMoov|eten|zadelstraat 22|7
+-|Theo Blom|bakker|zadelstraat 23|6
+-|Barsoi|kleding|zadelstraat 25|7
+-|FAIR & Vintage|cadeau|zadelstraat 27|6
+-|Groeten uit Utrecht|cadeau|zadelstraat 28|6
+-|Noe Loe|kleding|zadelstraat 29|7
+-|Number Nine|kleding|zadelstraat 30|7
+-|Drogisterij Slamat|drogist|zadelstraat 31|8
+-|Taj Mahal|eten|zadelstraat 32|7
+-|Freling en Freling|kleding|zadelstraat 35|7
+-|Nukuhiva|kleding|zadelstraat 36|7
+-|Pimpelmees|cadeau|zadelstraat 41|6.5
+-|Heerlijk Sushi 2go|snack|zadelstraat 45|6
+-|Sidonia|kleding|zadelstraat 47|7
+-|Aryan Telecom|telefoon|zakkendragerssteeg 5|5
+-|Little Wannahaves|cadeau|zakkendragerssteeg 8|6.5
+-|Bureaubewust|cadeau|zakkendragerssteeg 10|6
+-|Beauty Boost|schoonheid|zakkendragerssteeg 11|6
+-|Shear Madness|kapper|zakkendragerssteeg 14|5.5
+-|Beauty Boost|schoonheid|zakkendragerssteeg 17|6
+-|Het Vermaak Atelier|naai|zakkendragerssteeg 20|5.5
+-|Zeytindali|eten|zakkendragerssteeg 25|7
+-|De Zakkendrager|eten|zakkendragerssteeg 26|7
+-|Nail Salon Rose|schoonheid|zakkendragerssteeg 31|6
+-|Smaak|eten|zakkendragerssteeg 40|7
+-|Dagger Coffee|koffie|zijdebalenstraat 2|6.5
+-|Souvenirs Utrecht|cadeau|zoutmarkt 4|6
+-|Floris van Bommel|schoenen|zoutmarkt 12|7

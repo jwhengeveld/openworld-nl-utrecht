@@ -1,0 +1,162 @@
+diff --git a/docs/NIEUWE-STAD.md b/docs/NIEUWE-STAD.md
+index 1eff7c3..d656717 100644
+--- a/docs/NIEUWE-STAD.md
++++ b/docs/NIEUWE-STAD.md
+@@ -332,6 +332,7 @@ Wat je daarvan overneemt:
+ ### Laag 11. Verkeer en matrixborden
+ 
+ - `rijdt` (`links` of `rechts`) en `dichtheid` (inwoners per km²) in `stad.json`.
++- `kroos`: `false` in `stad.json` laat het kroos weg dat anders vanzelf op smal water ligt (voor stadsgrachten).
+ - `data/drukte.png` maakt het per buurt drukker of rustiger; `data/borden.json` zet de echte verkeersborden neer. Beide komen uit route 1 en staan in `lagen`.
+ - Eigen cijfers voor soorten en kleuren auto's: `stad.json` → `automix: {soorten: {hatch, estate, suv, van}, kleuren: [[r, g, b, aandeel]]}`. Zonder gelden de landelijke cijfers van de RDW.
+ - Strepen en vangrails: `data/snelweg.json` (laag `snelweg`) komt ook uit route 1. Zonder dat bestand meet het spel ze zelf op het asfalt.
+@@ -399,6 +400,7 @@ Coördinaten: x = oost, y = noord.
+ | `hefdeurBalken` | `[[x, y, ux, uy, straal], …]` | idem, langs een lijn |
+ | `plof` | `[x, y, getal]` | haalt grote overbruggingsdelen bij dit punt weg |
+ | `eigenpand` | `[[x, y], …]` | het pand om dit punt wordt niet gebouwd; dat doet het spel zelf |
++| `bomenlijst` | bestandsnaam in `tools/bomen/` | bomenkaart van de gemeente, gemaakt met `tools/bronnen/bomenlijst.py`: vult ontbrekende bomen aan en geeft bekende soorten hun vorm |
+ | `vrijeDeur` | `[x0, x1, y0, y1]` | geen bomen in dit vak |
+ | `metselkade` | `[x0, y0, x1, y1]` | in dit vak zijn kades van metselwerk in plaats van damwand |
+ | `stadhuis` | `[x, y]` | het pand op dit punt krijgt de stijl van een stadhuis |
+diff --git a/docs/schema/stad.schema.json b/docs/schema/stad.schema.json
+index d85f2e6..534fcae 100644
+--- a/docs/schema/stad.schema.json
++++ b/docs/schema/stad.schema.json
+@@ -126,6 +126,7 @@
+         "rechts"
+       ]
+     },
++    "kroos": { "type": "boolean", "description": "false: geen kroos op smal water (stadsgrachten)" },
+     "dichtheid": {
+       "type": "number",
+       "minimum": 0,
+diff --git a/game/engine/ov/trambestuur.js b/game/engine/ov/trambestuur.js
+index 76b8b82..c2f6127 100644
+--- a/game/engine/ov/trambestuur.js
++++ b/game/engine/ov/trambestuur.js
+@@ -473,7 +473,7 @@ export function boardTramDriver(trackIdx = 0, halte = null, plek = null) {
+   // zonder gekozen halte begin je een stukje voor de City, met een halte sta je er stil naast
+   const startStop =
+     halte != null
+-      ? c.st[clamp(halte, 0, c.st.length - 2)]
++      ? c.st[clamp(halte, 0, Math.max(0, c.st.length - 2))]
+       : c.st.find(s => s.n.includes('City')) || c.st[Math.min(1, c.st.length - 1)] || c.st[0];
+   const s =
+     plek != null
+diff --git a/game/engine/wereld/water.js b/game/engine/wereld/water.js
+index be89591..1d13371 100644
+--- a/game/engine/wereld/water.js
++++ b/game/engine/wereld/water.js
+@@ -9,6 +9,7 @@ import {
+   screenSize,
+ } from 'three/tsl';
+ import { G, GEB, TNX, TNY, TEGEL, pak, patch } from '../kern/core.js';
++import { STAD } from '../kern/stad.js';
+ import { vlak16, rij } from './tegel.js';
+ import { scene, masker } from './world.js';
+ import { gf } from './grond.js';
+@@ -71,7 +72,7 @@ export async function water() {
+  float mud=fbm(vW.xz*.03); vec3 midden=mix(vec3(.007,.022,.022),vec3(.016,.030,.018),mud); vec3 ondiep=mix(vec3(.052,.056,.026),vec3(.036,.050,.030),mud)*(.8+.4*fbm(vW.xz*.9));
+  diffuseColor.rgb=mix(ondiep*(.55+.7*clamp(V.y*1.6,0.,1.)),midden,smoothstep(0.,.62,diep))*(.82+.42*vlg(vW.xz))*(.88+.24*fbm(vW.xz*.11));
+  // kroos: vlekken in sloten, tegen de kant aan
+- float sloot=smoothstep(.34,.14,ov.g)*(1.-uSnow)*(1.-uAut*.6); gKroos=0.; float fwk=length(fwidth(vW.xz)); if(sloot>.01){ float veld=smoothstep(.54,.72,fbm(vW.xz*.11+31.)+(fbm(vW.xz*1.3)-.5)*.22)*sloot; float blad=mix(smoothstep(.30,.52,vn(vW.xz*17.+vec2(uTime*.03,0.))),.62,smoothstep(.015,.07,fwk)); gKroos=veld*blad; diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.075,.125,.018)*(.72+.56*vn(vW.xz*2.7)),gKroos); } }`,
++ float sloot=${STAD.kroos === false ? '0.' : '1.'}*smoothstep(.34,.14,ov.g)*(1.-uSnow)*(1.-uAut*.6); gKroos=0.; float fwk=length(fwidth(vW.xz)); if(sloot>.01){ float veld=smoothstep(.54,.72,fbm(vW.xz*.11+31.)+(fbm(vW.xz*1.3)-.5)*.22)*sloot; float blad=mix(smoothstep(.30,.52,vn(vW.xz*17.+vec2(uTime*.03,0.))),.62,smoothstep(.015,.07,fwk)); gKroos=veld*blad; diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.075,.125,.018)*(.72+.56*vn(vW.xz*2.7)),gKroos); } }`,
+       fNormal: /* glsl */ `{ vec2 p=vW.xz; float fw=1.5*sqrt(length(dFdx(p))*length(dFdy(p))); vec4 ov=textureLod(uOever,vec2((p.x-(${gf(GEB.x)}))/${gf(GEB.w)},(p.y-(${gf(GEB.z)}))/${gf(GEB.h)}),0.); float open=smoothstep(.12,.55,ov.g), luw=mix(.55,1.,smoothstep(.45,.85,ov.r));
+  // windvlagen: velden met meer of minder rimpel die met de wind meeschuiven
+  float vlaag=vlg(p);
+diff --git a/tools/bronnen/bomenlijst.py b/tools/bronnen/bomenlijst.py
+new file mode 100644
+index 0000000..66b1af0
+--- /dev/null
++++ b/tools/bronnen/bomenlijst.py
+@@ -0,0 +1,41 @@
++"""Boomsoorten uit de bomenkaart van een gemeente -> tools/bomen/<stad>.json, voor pijplijn.json: "bomenlijst": "<stad>.json".
++STAD=<id> python3 tools/bronnen/bomenlijst.py <bestand.json>     {"source": …, "trees": [{"lon", "lat", "latin", "planted"}, …]}
++
++De plek en de hoogte van de meeste bomen weet de pijplijn al (BGT en hoogtekaart); deze lijst zegt welke vorm een boom heeft
++en vult bomen aan die in de BGT ontbreken. Uitvoer: {"bron", "bomen": [[x, y, vorm, plantjaar], …]}, y = noord.
++Vorm: 0 breed, 1 slank, 2 klein, 3 naaldboom (zoals in tools/objects.py)."""
++import json
++import os
++import re
++import sys
++
++from pyproj import Transformer
++
++sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
++from stad import CX, CY, X0, X1, Y0, Y1, STAD   # noqa: E402
++from bronnen.ophalen import bewaar   # noqa: E402
++
++NAALD = r'^(Taxus|Pinus|Picea|Abies|Cedrus|Larix|Metasequoia|Taxodium|Sequoia|Thuja|Chamaecyparis|Cupress|Juniperus|Tsuga|Pseudotsuga|Araucaria|Cryptomeria)'
++SLANK = r'^(Populus|Betula|Alnus)|fastig|italica|pyramid|column|erecta|stricta'
++KLEIN = r'^(Prunus|Malus|Crataegus|Magnolia|Amelanchier|Cornus|Cercis|Laburnum|Parrotia|Morus|Corylus avellana|Syringa|Hibiscus|Mespilus|Euonymus|Rhus|Hamamelis|Acer (palmatum|ginnala|griseum))|globosum|umbraculifera|nana\b'
++
++
++def vorm(latijn):
++    """de vorm bij een wetenschappelijke naam, of None als de soort niet bekend is"""
++    if not latijn or latijn.startswith('Niet'):
++        return None
++    return 3 if re.search(NAALD, latijn) else 2 if re.search(KLEIN, latijn, re.I) else 1 if re.search(SLANK, latijn, re.I) else 0
++
++
++if __name__ == '__main__':
++    J = json.load(open(sys.argv[1], encoding='utf-8'))
++    rd = Transformer.from_crs(4326, 28992, always_xy=True).transform
++    uit = []
++    for t in J['trees']:
++        x, y = rd(t['lon'], t['lat'])
++        x, y = x - CX, y - CY
++        if X0 < x < X1 and Y0 < y < Y1:
++            uit.append([round(x, 1), round(y, 1), vorm(t.get('latin')), t.get('planted') or 0])
++    pad = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'bomen', STAD + '.json'))
++    bewaar(pad, json.dumps({'bron': J.get('source', ''), 'bomen': uit}, separators=(',', ':')).encode())
++    print(len(uit), 'bomen ->', pad)
+diff --git a/tools/maak_stad.py b/tools/maak_stad.py
+index 517e4c6..44bfad3 100644
+--- a/tools/maak_stad.py
++++ b/tools/maak_stad.py
+@@ -224,7 +224,7 @@ def bouw(sid, args):
+             if f in ('ortho', 'ras') and stand['plek'][0] == stad['rd']:
+                 continue
+             q = os.path.join(data, f)
+-            shutil.rmtree(q, ignore_errors=True) if os.path.isdir(q) else os.remove(q)
++            shutil.rmtree(q, ignore_errors=True) if os.path.isdir(q) else os.path.exists(q) and os.remove(q)   # op exFAT verdwijnt het bestand ._naam samen met naam
+         stand = {}
+     stand = stand or dict(stad=sid, plek=plek, stappen={})
+     env = dict(os.environ, STAD=sid, NG_DATA=data, PYTHONDONTWRITEBYTECODE='1', PYTHONUNBUFFERED='1')
+diff --git a/tools/objects.py b/tools/objects.py
+index 52cbbaf..0e9af38 100644
+--- a/tools/objects.py
++++ b/tools/objects.py
+@@ -20,10 +20,16 @@ area=blokken(lambda a:(ndi.uniform_filter((a>2.2).astype('f4'),25)*156).astype('
+ sm=blokken(lambda a:ndi.gaussian_filter(a,1.6),veg,pad=20); pk=(sm==blokken(lambda a:ndi.maximum_filter(a,11),sm,pad=20))&(sm>3.2); say('toppen'); pk&=np.isin(cls,[10,11,12,13,14,16,23,5,15]); pr,pc=np.nonzero(pk); del sm,pk; X=np.stack([(pc+.5)/2+X0,Y1-(pr+.5)/2],1)
+ vul=blokken(lambda a:ndi.uniform_filter((a>2.2).astype('f4'),7),veg,pad=20); dun=vul[pr,pc]<.48; del vul; print('geen boom maar een kabel of mast',int(dun.sum())); X=X[~dun]   # een kroon vult de omgeving, een hoogspanningskabel niet
+ far=cKDTree(T).query(X)[0]>3.4; X=X[far&binnen(X)]; r2,c2=px(*X.T); H2=np.clip(mx[r2,c2],3.2,31); R2=np.clip(np.minimum(np.sqrt(area[r2,c2]/np.pi),.4*H2),1.1,5.5)
+-A=np.concatenate([np.column_stack([T,H,Rc]),np.column_stack([X,H2,R2])]); r,c=px(A[:,0],A[:,1]); z=land[r,c]
++A=np.concatenate([np.column_stack([T,H,Rc]),np.column_stack([X,H2,R2])]); BL=None
++if PIJP.get('bomenlijst'):   # soorten uit de bomenkaart van de gemeente (tools/bronnen/bomenlijst.py); een boom die nog ontbreekt komt erbij
++    BL=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'bomen',PIJP['bomenlijst'])))['bomen']; Q=np.array([b[:2] for b in BL]); r,c=px(*Q.T); mis=(cKDTree(A[:,:2]).query(Q)[0]>3)&binnen(Q)&(np.asarray(bld)[r,c]==0)&np.isin(np.asarray(cls)[r,c],[2,3,4,7,8,9,10,11,12,13,14,16,23,5,15]); Q,r,c=Q[mis],r[mis],c[mis]
++    H3=np.where(mx[r,c]>3.2,np.minimum(mx[r,c],14),np.clip(3.5+.22*(2026-np.array([b[3] or 2010 for b in BL])[mis]),3.5,11)); A=np.concatenate([A,np.column_stack([Q,H3,np.clip(.3*H3,1.1,5)])]); print('bomen uit de lijst erbij',len(Q),'van',len(BL))
++r,c=px(A[:,0],A[:,1]); z=land[r,c]
+ kl=lambda dr,dc:O[np.clip(r+dr,0,NY-1),np.clip(c+dc,0,NX-1)].astype('f4'); col=np.mean([kl(i,j) for i in range(-3,4) for j in range(-3,4)],0); dkm=np.isnan(deck[r,c]); 
+ kind=np.where(A[:,2]<5.5,2,np.where(rng.random(len(A))<.22,1,0))  # 0 breed loof, 1 slank loof (populier/berk), 2 klein
+ con=(col[:,2]>col[:,0]*1.02)&(A[:,3]<.24*A[:,2]); kind[con]=3
++if BL:
++    d,j=cKDTree([b[:2] for b in BL]).query(A[:,:2]); vm=np.array([-1 if b[2] is None else b[2] for b in BL])[j]; k=(d<3)&(vm>=0); kind[k]=np.where((vm[k]==2)&(A[k,2]>9),0,vm[k]); print('boomsoort bekend',int(k.sum()),'van',len(A))
+ tr=np.zeros(len(A),dtype=[('p','<i4',3),('h','u1'),('r','u1'),('k','u1'),('c','u1',3),('_','u1')]); tr['p'][:,0]=A[:,0]*20;tr['p'][:,1]=A[:,1]*20;tr['p'][:,2]=z*100;tr['h']=np.clip(A[:,2]*8,0,255);tr['r']=np.clip(A[:,3]*30,0,255);tr['k']=kind;tr['c']=col; tr=tr[dkm&(cls[r,c]!=17)]; print('bomen BGT',len(T),'uit AHN',len(X),np.bincount(kind)); UIT=dict(bomen=tr)
+ # --- struiken: lage begroeiing uit AHN
+ low=(ndsm>.45)&(ndsm<2.6)&(bld==0)&(cls!=15)&np.isin(cls,[10,11,12,23,13]); low&=blokken(lambda a:ndi.uniform_filter(a.astype('f4'),5)>.55,low,pad=10,dt=bool)
+diff --git a/tools/vrij.py b/tools/vrij.py
+index c392b21..4ad88ee 100644
+--- a/tools/vrij.py
++++ b/tools/vrij.py
+@@ -130,7 +130,8 @@ def omleiden(edges,muren,land,zacht,cel=.25):
+             if eb and len(f) and f[0]*.5>5: q=q[:f[0]-1]; ing+=1
+             elif ea and len(f) and (len(q)-1-f[-1])*.5>5: q=q[f[-1]+2:]; ing+=1
+             else: weg.append(i); continue
+-        l=shapely.LineString(q[:,:2]).simplify(.05); k=shapely.get_coordinates(shapely.segmentize(l,6.)); ii=np.r_[0,np.array([np.argmin(np.hypot(q[:,0]-x,q[:,1]-y)) for x,y in k[1:-1]],int),len(q)-1]; C[i]=np.column_stack([k,q[ii,2]])
++        if len(q)<2 or np.hypot(*(np.diff(q[:,:2],axis=0)).T).sum()<.3: weg.append(i); continue   # na het inkorten bleef er niets over
++        l=shapely.LineString(q[:,:2]).simplify(.05); l=l if l.length>.05 else shapely.LineString(q[:,:2]); k=shapely.get_coordinates(shapely.segmentize(l,6.)); ii=np.r_[0,np.array([np.argmin(np.hypot(q[:,0]-x,q[:,1]-y)) for x,y in k[1:-1]],int),len(q)-1]; C[i]=np.column_stack([k,q[ii,2]])
+     # --- ruimte naast de hartlijn
+     for i,(e,c) in enumerate(zip(edges,C)):
+         o,r=strookmaat(e); d=vrij(c[:,:2],c[:,2]) if len(c)>1 else np.full(len(c),3.2)

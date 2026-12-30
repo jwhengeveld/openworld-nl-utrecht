@@ -1,0 +1,30 @@
+{
+  "fasen": {},
+  "vragen": [
+    {
+      "fase": "plekken",
+      "datum": "2026-12-30",
+      "vraag": "Kloppen de teksten bij de 29 plekken? Ze rusten op Wikipedia en algemene kennis, zonder tweede bron."
+    },
+    {
+      "fase": "plekken",
+      "datum": "2026-12-30",
+      "vraag": "Klopt de vorm van de nagebouwde Domtoren? De hoogtes zijn gepubliceerd, de breedte van het tweede vierkant en de lantaarn is geschat."
+    },
+    {
+      "fase": "winkels",
+      "datum": "2026-12-30",
+      "vraag": "Zijn de winkels nog actueel? De lijst komt uit OpenStreetMap en is niet ter plaatse gecontroleerd."
+    },
+    {
+      "fase": "water",
+      "datum": "2026-12-30",
+      "vraag": "De werven langs de Oudegracht liggen er, maar de werfkelders zijn niet te betreden. Moeten die erbij?"
+    },
+    {
+      "fase": "openbaar",
+      "datum": "2026-12-30",
+      "vraag": "Moet Utrecht in aanbod.json, de lijst van goedgekeurde steden?"
+    }
+  ]
+}

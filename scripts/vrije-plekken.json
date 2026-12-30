@@ -1,0 +1,360 @@
+{
+ "missies": [
+  {
+   "id": "ut-touw",
+   "beller": "De beiaardier",
+   "naam": "Een klepel te kort",
+   "lijn": "Er mist een klepel in de Domtoren en over een uur moet ik spelen. Zonder die ene klepel klinkt elk lied als een vraag. Hij ligt bij het Spoorwegmuseum, vraag niet waarom.",
+   "pickup": [
+    640,
+    345,
+    "het Spoorwegmuseum"
+   ],
+   "deliver": [
+    -24,
+    -12,
+    "de Domtoren"
+   ],
+   "opties": [
+    {
+     "label": "Rustig, het is brons",
+     "heat": 0
+    },
+    {
+     "label": "De stad luistert al",
+     "heat": 0,
+     "snel": true
+    }
+   ]
+  },
+  {
+   "id": "ut-boek",
+   "beller": "Iemand van de bibliotheek",
+   "naam": "Honderd jaar te laat",
+   "lijn": "Er is een boek gevonden dat nog in het postkantoor hoorde te liggen. Het ligt bij Sonnenborgh. Breng het naar de Neude, dan rekenen wij de boete uit.",
+   "pickup": [
+    528.0,
+    564.5,
+    "Sonnenborgh"
+   ],
+   "deliver": [
+    -205,
+    -318,
+    "de bibliotheek op de Neude"
+   ],
+   "opties": [
+    {
+     "label": "Met een kaft eromheen",
+     "heat": 0
+    },
+    {
+     "label": "De boete loopt nog",
+     "heat": 0,
+     "snel": true
+    }
+   ]
+  },
+  {
+   "id": "ut-meel",
+   "beller": "De molenaar",
+   "naam": "Zakken voor Rijn en Zon",
+   "lijn": "De wind staat goed en ik heb niets te malen. Er staat graan klaar bij het Ledig Erf. Achttien meter omhoog doe ik zelf wel.",
+   "pickup": [
+    144.5,
+    1007.0,
+    "het Ledig Erf"
+   ],
+   "deliver": [
+    -378.0,
+    -950.5,
+    "molen Rijn en Zon"
+   ],
+   "opties": [
+    {
+     "label": "Zonder morsen",
+     "heat": 0
+    },
+    {
+     "label": "Voor de wind gaat liggen",
+     "heat": 0,
+     "snel": true
+    }
+   ]
+  },
+  {
+   "id": "ut-bloem",
+   "beller": "Een bloemenman",
+   "naam": "Tulpen met haast",
+   "lijn": "Het is druk op het Janskerkhof en mijn laatste emmer staat nog bij het Griftpark. Rijd even langs de schouwburg, daar staat een vaas die ook mee moet.",
+   "pickup": [
+    433.5,
+    -1136.5,
+    "het Griftpark"
+   ],
+   "deliver": [
+    4.0,
+    -352.0,
+    "het Janskerkhof"
+   ],
+   "mid": [
+    400,
+    -320,
+    "de schouwburg"
+   ],
+   "opties": [
+    {
+     "label": "Ze moeten rechtop blijven",
+     "heat": 0
+    },
+    {
+     "label": "Straks hangen ze",
+     "heat": 0,
+     "snel": true
+    }
+   ]
+  },
+  {
+   "id": "ut-ufo",
+   "beller": "De conciërge van de Inktpot",
+   "naam": "Parkeerkaart voor een ufo",
+   "lijn": "Er ligt al sinds 2000 een ufo op ons dak en nu wil iemand weten of hij een parkeerkaart heeft. Haal er even een bij het Stadskantoor.",
+   "pickup": [
+    -860,
+    165,
+    "het Stadskantoor"
+   ],
+   "deliver": [
+    -374.0,
+    311.5,
+    "de Inktpot"
+   ],
+   "opties": [
+    {
+     "label": "Hij gaat nergens heen",
+     "heat": 0
+    },
+    {
+     "label": "De controleur komt eraan",
+     "heat": 0,
+     "snel": true
+    }
+   ]
+  },
+  {
+   "id": "ut-orgel",
+   "beller": "De man van het draaiorgel",
+   "naam": "Het derde couplet",
+   "lijn": "Mijn orgel speelt twee coupletten en dan niets. Het derde ligt nog bij TivoliVredenburg. Breng het naar het museum, voordat iedereen het refrein kwijt is.",
+   "pickup": [
+    -565.5,
+    -150.5,
+    "TivoliVredenburg"
+   ],
+   "deliver": [
+    -125.0,
+    -31.5,
+    "Museum Speelklok"
+   ],
+   "opties": [
+    {
+     "label": "In de maat",
+     "heat": 0
+    },
+    {
+     "label": "Er staat al publiek",
+     "heat": 0,
+     "snel": true
+    }
+   ]
+  }
+ ],
+ "brandkranen": [
+  [
+   52.5,
+   55.5
+  ],
+  [
+   -36.5,
+   -121.0
+  ],
+  [
+   -190.0,
+   -99.0
+  ],
+  [
+   -318.5,
+   -129.5
+  ],
+  [
+   -250.0,
+   -397.5
+  ],
+  [
+   -69.0,
+   -424.5
+  ],
+  [
+   131.0,
+   -359.5
+  ],
+  [
+   283.0,
+   -300.0
+  ],
+  [
+   330.0,
+   -90.5
+  ],
+  [
+   336.0,
+   84.0
+  ],
+  [
+   129.5,
+   330.0
+  ],
+  [
+   -42.0,
+   330.0
+  ],
+  [
+   -231.0,
+   239.0
+  ],
+  [
+   -187.5,
+   477.5
+  ],
+  [
+   60,
+   620
+  ],
+  [
+   205.0,
+   821.0
+  ],
+  [
+   430.0,
+   519.5
+  ],
+  [
+   600,
+   260
+  ],
+  [
+   704.0,
+   -249.5
+  ],
+  [
+   619.0,
+   -695.0
+  ],
+  [
+   252.0,
+   -846.0
+  ],
+  [
+   -158.0,
+   -899.0
+  ],
+  [
+   -442.0,
+   -874.5
+  ],
+  [
+   -623.5,
+   -330.0
+  ],
+  [
+   -1100,
+   -250
+  ],
+  [
+   -1010.0,
+   555.5
+  ],
+  [
+   -598.0,
+   998.0
+  ],
+  [
+   600.5,
+   1003.0
+  ],
+  [
+   1102.5,
+   395.0
+  ],
+  [
+   1150.0,
+   -451.0
+  ]
+ ],
+ "vaten": [
+  [
+   -150,
+   -330
+  ],
+  [
+   110,
+   -330
+  ],
+  [
+   490,
+   220
+  ],
+  [
+   448.5,
+   -1086.0
+  ],
+  [
+   -702.0,
+   1001.5
+  ],
+  [
+   1227.0,
+   152.5
+  ],
+  [
+   -1197.0,
+   308.5
+  ],
+  [
+   560,
+   900
+  ],
+  [
+   -433.5,
+   -559.5
+  ],
+  [
+   -1000,
+   -700
+  ],
+  [
+   899.5,
+   -896.0
+  ],
+  [
+   0,
+   900
+  ]
+ ],
+ "depots": [
+  [
+   "de Neude",
+   -150.0,
+   -333.5
+  ],
+  [
+   "het Ledig Erf",
+   161.5,
+   1008.0
+  ],
+  [
+   "de Kruisvaart",
+   -694.5,
+   1006.0
+  ]
+ ]
+}

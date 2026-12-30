@@ -18,3 +18,15 @@ Uit slop-utrecht komen de bomenkaart van de gemeente (2026), de Domtoren als mid
 ## Opnieuw bouwen
 
 `scripts/pijplijn.json` hoort in `game/steden/utrecht/` en `scripts/bomenlijst.py` in `tools/bronnen/` van de [engine](https://github.com/jwhengeveld/openworld-engine). Het script maakt van de bomenkaart een lijst met plek en vorm.
+
+### Bestanden voor een nieuwe bouw
+
+| Bestand in `scripts/` | Waar het hoort of wat het doet |
+|---|---|
+| `engine-2.6.3.patch` | kleine aanpassingen aan de engine en de bouwscripts die deze bouw gebruikte: `git apply` op versie 2.6.3 |
+| `pijplijn.json` | `game/steden/utrecht/pijplijn.json` |
+| `winkels.txt` | `tools/winkels/utrecht.txt`, uit OpenStreetMap (ODbL) |
+| `bomen.json` | `tools/bomen/utrecht.json` |
+| `inhoud.py` | schrijft teksten, plekken en opdrachten in `stad.json` en `taal/`; leest `wijken.json`, `racenamen.json` en `vrije-plekken.json` ernaast |
+
+Wat nog nagevraagd moet worden staat in [open-vragen.json](open-vragen.json). Wie Utrecht goed kent is welkom om te helpen.
