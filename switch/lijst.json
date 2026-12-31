@@ -1,5 +1,9 @@
 {
   "formaat": 1,
   "id": "utrecht",
-  "versie": "1.0.3"
+  "versie": "1.0.3",
+  "eigen": {
+    "versie": "1.0.4",
+    "grootte": 550798013
+  }
 }
